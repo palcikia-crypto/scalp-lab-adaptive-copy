@@ -149,6 +149,7 @@ a { color:var(--blue); text-decoration:none; }
     </div>
   </div>
   <div class="upd" id="ticker">автообновление каждые 60 сек</div>
+  <div id="watchdog" style="display:none;margin:10px 0 0;padding:10px 14px;border-radius:10px;border:1px solid var(--red);background:rgba(248,81,73,.08);color:var(--red);font-weight:600;font-size:13px">⏰ <span id="watchdog-text"></span></div>
   <!-- ===== VIEW: OVERVIEW ===== -->
   <div class="view on" id="v-overview">
     <div class="panel"><h2>⚡ Котировки в реальном времени <span class="tag" id="quotes-upd">Binance live</span></h2><div class="quotes" id="quotes"><div class="fallback">загрузка котировок…</div></div><div class="legend" style="margin-top:10px"><span>обновление каждые 10 сек · мини-график: свечи 5м за 4 часа · если пусто — API Binance недоступен из вашей сети</span></div></div>
@@ -211,6 +212,16 @@ a { color:var(--blue); text-decoration:none; }
       </select></div>
       <div class="lb-cards" id="lb-cards"><div class="fallback">загрузка…</div></div>
       <div class="tbl-wrap"><table id="lb-table"></table></div>
+    </div>
+    <div class="panel">
+      <h2>🛡 Стабильные стратегии <span class="tag" id="stab-upd">медиана всех прогонов</span></h2>
+      <div class="kpis" style="margin-bottom:12px">
+        <div class="kpi"><div class="label">Связок оценено</div><div class="value" id="s-combos">—</div><div class="note">стратегия · пара · TF</div></div>
+        <div class="kpi"><div class="label">Прогонов учтено</div><div class="value" id="s-runs">—</div><div class="note">все волны бэктестов</div></div>
+        <div class="kpi"><div class="label">Обновлено</div><div class="value" id="s-age">—</div><div class="note">воркером каждые 30 мин</div></div>
+      </div>
+      <div class="tbl-wrap" style="display:block"><table id="stab-table"></table></div>
+      <div class="legend" style="margin-top:10px"><span>медиана OOS Sharpe по ВСЕМ прогонам волны: связка устойчива, если она в плюсе в среднем, а не в одном удачном прогоне · именно по этой метрике 🛡-портфель отбирает стратегии для торговли</span></div>
     </div>
     <div class="panel"><h2>🗄 Архив всех стратегий <span class="tag">каждый бэктест сохранён в репозитории</span></h2>
       <div class="kpis" style="margin-bottom:12px">
@@ -589,6 +600,47 @@ function sortLb(c) {
   renderLb();
 }
 function sortSel(c) { lbSort = { col: c, dir: -1 }; renderLb(); }
+var WD_STAMPS = {};
+function watchStamp(src, iso) {
+  if (!iso) return;
+  var t = Date.parse(iso.endsWith("Z") ? iso : iso + "Z");
+  if (!isNaN(t)) WD_STAMPS[src] = t;
+}
+function renderWatchdog() {
+  var el = document.getElementById("watchdog");
+  if (!el) return;
+  var LIMIT = 90, parts = [];
+  for (var src in WD_STAMPS) {
+    var age = Math.round((Date.now() - WD_STAMPS[src]) / 60000);
+    if (age > LIMIT) parts.push(src + " — " + age + " мин назад");
+  }
+  if (parts.length) { document.getElementById("watchdog-text").textContent = "Данные устарели (" + parts.join("; ") + "). Возможно, воркер остановился — проверьте вкладку Воркер."; el.style.display = "block"; }
+  else el.style.display = "none";
+}
+function loadStability() {
+  return fetchText(RAW + "results/stability.json").then(function (txt) {
+    if (!txt) return;
+    var d;
+    try { d = JSON.parse(txt); } catch (e) { return; }
+    var rows = d.top || [];
+    var uc = document.getElementById("s-combos");
+    if (uc) uc.textContent = d.combos != null ? d.combos : "—";
+    var ur = document.getElementById("s-runs");
+    if (ur) ur.textContent = d.total_runs != null ? d.total_runs : "—";
+    var ua = document.getElementById("s-age");
+    if (ua && d.updated) ua.textContent = d.updated.slice(5, 16).replace("T", " ") + " UTC";
+    watchStamp("стабильность", d.updated);
+    var el = document.getElementById("stab-table");
+    if (!el || !rows.length) return;
+    var h = "<tr><th>#</th><th>стратегия</th><th>пара</th><th>TF</th><th>прогонов</th><th>медиана Sharpe</th><th>min</th><th>max</th><th>% плюса</th><th>gold</th></tr>";
+    rows.forEach(function (r, i) {
+      var ms = parseFloat(r.median_sharpe);
+      var col = ms > 1 ? "var(--green)" : (ms > 0 ? "var(--text)" : "var(--red)");
+      h += "<tr><td>" + (i + 1) + "</td><td>" + (STRAT_RU[r.strategy] || r.strategy) + "</td><td>" + r.symbol.replace("USDT", "") + "</td><td>" + r.tf + "</td><td>" + r.runs + "</td><td style='color:" + col + ";font-weight:700'>" + (ms > 0 ? "+" : "") + ms.toFixed(2) + "</td><td>" + (r.min_sharpe > 0 ? "+" : "") + parseFloat(r.min_sharpe).toFixed(2) + "</td><td>" + (r.max_sharpe > 0 ? "+" : "") + parseFloat(r.max_sharpe).toFixed(2) + "</td><td>" + Math.round(r.share_positive * 100) + "%</td><td>" + (r.gold ? "★" : "") + "</td></tr>";
+    });
+    el.innerHTML = h;
+  });
+}
 function loadReport() {
   return fetchText(RAW + "reports/REPORT.md").then(function (txt) {
     if (!txt) { document.getElementById("report-body").textContent = "Отчёт появится после первого обновления репортёра."; return; }
@@ -619,6 +671,7 @@ function loadPaper() {
   return fetchText(RAW + "results/paper.json").then(function (txt) {
     if (!txt) { document.getElementById("paper-positions").innerHTML = "<div class='fallback'>бумажный трейдинг стартует после первого прогона воркера</div>"; document.getElementById("paper-trades").innerHTML = "<div class='fallback'>—</div>"; return; }
     var p = JSON.parse(txt);
+    watchStamp("paper", p.updated);
     var s = p.stats || {}; if (!s.n_trades && (p.closed || []).length) { var _cl = p.closed, _w = _cl.filter(function (c) { return c.pnl_pct > 0; }).length; s.n_trades = _cl.length; s.winrate = Math.round(_w * 100 / _cl.length); } if (s.equity == null && p.equity != null) { s.equity = p.equity; s.pnl_pct = (p.equity - (p.capital_start || 1000)) / (p.capital_start || 1000) * 100; }
     var eq = document.getElementById("p-equity");
     eq.textContent = s.equity != null ? "$" + s.equity.toFixed(2) : "—";
@@ -930,9 +983,11 @@ function refreshAll() {
   loadProgress();
   loadQueue();
   loadLeaderboard();
+  loadStability();
   loadReport();
   loadPaper();
   loadRotation();
+  renderWatchdog();
   loadVerification();
   loadArchive();
 }
@@ -941,6 +996,7 @@ refreshAll();
 loadQuotes();
 loadSparks();
 setInterval(refreshAll, 60000);
+setInterval(renderWatchdog, 30000);
 setInterval(loadQuotes, 10000);
 setInterval(loadSparks, 60000);
 renderCndChips();

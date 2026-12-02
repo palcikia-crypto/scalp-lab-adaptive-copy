@@ -44,6 +44,7 @@ MAX_TRACK = 8
 MIN_T = 1.5      # t-статистика OOS: ниже - эдж статистически не значим
 MIN_PF = 1.01    # минимальный profit factor после издержек
 STAB_REF = 0.35  # эталон стабильности параметров (ниже - штраф к скору)
+MEDIAN_MIN = 0.0 # медиана OOS Sharpe по ВСЕМ прогонам связки: ниже - связка не в портфель
 LOOKBACK_DAYS = {"1m": 2, "5m": 7, "15m": 12, "1h": 40}
 PAPER_BUDGET_S = 120
 COST = {"taker": 2 * (config.FEE + config.SLIP),
@@ -91,6 +92,7 @@ def gold_keys():
 
 def top_strategies():
     best = {}
+    runs = {}
     for f in glob.glob("results/backtest/*.json"):
         try:
             r = json.load(open(f))
@@ -99,17 +101,20 @@ def top_strategies():
         if not (isinstance(r, dict) and "oos" in r):
             continue
         k = (r.get("strategy"), r.get("symbol"), r.get("tf"))
+        o = r.get("oos_maker") if isinstance(r.get("oos_maker"), dict) else r["oos"]
+        runs.setdefault(k, []).append(float(o.get("sharpe", 0.0)))
         try:
             mt = os.path.getmtime(f)
         except Exception:
             mt = 0
         if k not in best or mt >= best[k][0]:
             best[k] = (mt, r)
+    medians = {k: float(np.median(v)) for k, v in runs.items()}
     all_res = [v[1] for v in best.values()]
     bts = []
     cand = []
     stats = {"total": len(all_res), "low_trades": 0, "low_folds": 0,
-             "low_pf": 0, "low_t": 0, "no_params": 0, "admitted": 0}
+             "low_pf": 0, "low_t": 0, "low_median": 0, "no_params": 0, "admitted": 0}
     gold = gold_keys()
     for r in all_res:
         o = r["oos"]
@@ -122,20 +127,25 @@ def top_strategies():
             reason = "low_pf"
         elif o.get("t", 0) <= MIN_T:
             reason = "low_t"
+        med = medians.get((r.get("strategy"), r.get("symbol"), r.get("tf")), o.get("sharpe", 0))
+        if not reason and med <= MEDIAN_MIN:
+            reason = "low_median"
         if reason:
             stats[reason] += 1
             if o.get("sharpe", 0) > 0.5:
                 cand.append({"strategy": r.get("strategy"),
                              "symbol": r.get("symbol"), "tf": r.get("tf"),
                              "sharpe": round(o.get("sharpe", 0), 2),
+                             "median_sharpe": round(med, 2),
                              "t": round(o.get("t", 0), 2),
                              "pf": round(o.get("pf", 0), 3),
                              "stability": round(r.get("param_stability", 0), 2),
                              "reason": reason})
             continue
-        # композитный скор: OOS Sharpe x штраф за нестабильность параметров,
-        # золотое подтверждение добавляет бонус x1.25
-        score = o.get("sharpe", 0) * min(1.0, r.get("param_stability", 0) / STAB_REF)
+        # композитный скор: медиана OOS Sharpe по всем прогонам x штраф за
+        # нестабильность параметров, золотое подтверждение добавляет бонус x1.25.
+        # Медиана вместо последнего прогона убирает эффект выбора удачной волны
+        score = med * min(1.0, r.get("param_stability", 0) / STAB_REF)
         if "-".join([r["strategy"], r["symbol"], r["tf"]]) in gold:
             score *= 1.25
         bts.append((score, r))
@@ -147,6 +157,7 @@ def top_strategies():
         if key in seen:
             continue
         seen.add(key)
+        med = medians.get(key, r["oos"].get("sharpe", 0.0))
         try:
             params = json.loads(r.get("top_param", "{}"))
         except Exception:
@@ -158,6 +169,8 @@ def top_strategies():
         fee_mode = "maker" if r["strategy"] in strategies.MAKER_SET else "taker"
         out.append({"key": "-".join(key), "strategy": r["strategy"],
                     "symbol": r["symbol"], "tf": r["tf"],
+                    "median_sharpe": round(med, 2),
+                    "runs": len(runs.get(key, [1])),
                     "params": params, "fee_mode": fee_mode,
                     "gold": "-".join(key) in gold,
                     "oos_sharpe": round(r["oos"]["sharpe"], 2),

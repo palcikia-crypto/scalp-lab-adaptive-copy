@@ -2,6 +2,7 @@ import glob
 import json
 import math
 import os
+import time
 from collections import defaultdict
 
 import numpy as np
@@ -62,9 +63,39 @@ def economics(r):
     return daily, monthly, tpd
 
 
+def stability_table(bts):
+    """Медиана OOS Sharpe по всем прогонам каждой связки - устойчивость эджа
+    между волнами, а не один удачный прогон. Плюс min/max и доля плюсов."""
+    runs = defaultdict(list)
+    for r in bts:
+        k = (r.get("strategy"), r.get("symbol"), r.get("tf"))
+        o = r.get("oos_maker") if isinstance(r.get("oos_maker"), dict) else r["oos"]
+        runs[k].append(float(o.get("sharpe", 0.0)))
+    golds = set()
+    for f in glob.glob("results/gold/*.json"):
+        try:
+            g = json.load(open(f))
+        except Exception:
+            continue
+        if g.get("gold"):
+            golds.add("-".join([g.get("strategy", ""), g.get("symbol", ""), g.get("tf", "")]))
+    out = []
+    for k, sh in runs.items():
+        out.append({"strategy": k[0], "symbol": k[1], "tf": k[2],
+                    "runs": len(sh),
+                    "median_sharpe": round(float(np.median(sh)), 3),
+                    "min_sharpe": round(min(sh), 3),
+                    "max_sharpe": round(max(sh), 3),
+                    "share_positive": round(sum(1 for s in sh if s > 0) / len(sh), 3),
+                    "gold": "-".join(k) in golds})
+    out.sort(key=lambda x: (-x["median_sharpe"], -x["runs"]))
+    return out
+
+
 def main():
     os.makedirs("reports", exist_ok=True)
     best = {}
+    raw = []
     for f in glob.glob("results/backtest/*.json"):
         try:
             r = json.load(open(f))
@@ -78,6 +109,7 @@ def main():
                 mt = 0
             if k not in best or mt >= best[k][0]:
                 best[k] = (mt, r)
+            raw.append(r)
     bts = [v[1] for v in best.values()]
     scans = []
     for f in glob.glob("results/scan/*.json"):
@@ -168,6 +200,25 @@ def main():
         else:
             lines.append("Пока ни один паттерн не прошел статзначимую проверку (это нормальный результат - зато без подгонок).")
         lines.append("")
+
+    lines.append("## 🛡 Стабильные связки (медиана OOS Sharpe по всем прогонам)")
+    lines.append("")
+    lines.append("Медиана по всем волнам вместо последнего прогона - защита от эффекта выбора удачной волны. Портфель paper-трейдинга отбирается по этой метрике.")
+    lines.append("")
+    lines.append("| стратегия | пара | TF | прогонов | медиана Sharpe | min | max | доля >0 | gold |")
+    lines.append("|---|---|---|---|---|---|---|---|---|")
+    stab = stability_table(raw)
+    for row in stab[:20]:
+        lines.append("| %s | %s | %s | %d | %+.2f | %+.2f | %+.2f | %.0f%% | %s |" % (
+            row["strategy"], row["symbol"], row["tf"], row["runs"],
+            row["median_sharpe"], row["min_sharpe"], row["max_sharpe"],
+            row["share_positive"] * 100, "★" if row["gold"] else ""))
+    lines.append("")
+
+    with open("results/stability.json", "w") as f:
+        json.dump({"updated": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                   "total_runs": len(raw), "combos": len(stab),
+                   "top": stab[:30]}, f)
 
     with open("reports/REPORT.md", "w") as f:
         f.write(chr(10).join(lines))
