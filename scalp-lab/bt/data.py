@@ -79,11 +79,15 @@ def klines(symbol, tf, days, cache_dir=".cache"):
     try:
         df = _klines_raw(symbol, tf, days, cache_dir)
     except RuntimeError:
-        # some futures symbols are quoted as 1000<SYM>USDT (e.g. PEPE)
+        # some futures symbols are quoted as 1000<SYM>USDT (e.g. PEPE);
+        # приводим цены к шкале спотового тикера (контракт = 1000 монет),
+        # иначе paper смешивает спот (live) и фьючерс (архив) на x1000
         if not symbol.endswith("USDT") or symbol.startswith("1000"):
             raise
         alt = "1000" + symbol
         df = _klines_raw(alt, tf, days, cache_dir)
+        for c in ("open", "high", "low", "close"):
+            df[c] = df[c] / 1000.0
     _MEMO[key] = df
     return df
 
