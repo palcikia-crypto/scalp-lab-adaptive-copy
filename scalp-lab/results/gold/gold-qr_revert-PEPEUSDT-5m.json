@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": 0.19, "base_pf": 1.002, "neighbor_median_sharpe": -0.05, "n_neighbors": 4, "sharpe_half1": -0.16, "sharpe_half2": 0.52, "mc_p5_total": -1.5288, "folds": 47, "params": {"n": 200, "q": 0.05}, "kind": "gold", "symbol": "PEPEUSDT", "tf": "5m", "strategy": "qr_revert", "fee_mode": "maker"}

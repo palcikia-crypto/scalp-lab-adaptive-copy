@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02T10:00:55Z",
- "equity": 1606.77,
- "peak": 1606.77,
+ "updated": "2026-12-02T10:32:31Z",
+ "equity": 1650.84,
+ "peak": 1650.84,
  "drawdown_pct": 0.0,
  "global_mult": 1.0,
  "alerts": [],
@@ -43,13 +43,13 @@
    "bt_expect_pct": null
   },
   "bb_maker-NEARUSDT-5m": {
-   "n_paper": 42,
-   "avg_paper_pct": 1.491,
+   "n_paper": 43,
+   "avg_paper_pct": 1.539,
    "bt_expect_pct": null
   },
   "wick_vol-FILUSDT-5m": {
-   "n_paper": 15,
-   "avg_paper_pct": 0.033,
+   "n_paper": 16,
+   "avg_paper_pct": 0.366,
    "bt_expect_pct": null
   }
  }
