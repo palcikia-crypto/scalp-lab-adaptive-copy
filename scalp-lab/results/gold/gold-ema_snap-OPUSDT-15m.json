@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": 0.41, "base_pf": 1.014, "neighbor_median_sharpe": -0.28, "n_neighbors": 4, "sharpe_half1": -0.61, "sharpe_half2": 1.38, "mc_p5_total": -0.7052, "folds": 20, "params": {"k": 2.0, "n": 20}, "kind": "gold", "symbol": "OPUSDT", "tf": "15m", "strategy": "ema_snap", "fee_mode": "maker"}

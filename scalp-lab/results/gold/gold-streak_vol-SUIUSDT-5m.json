@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -0.45, "base_pf": 0.993, "neighbor_median_sharpe": -0.18, "n_neighbors": 6, "sharpe_half1": 0.09, "sharpe_half2": -1.05, "mc_p5_total": -1.1552, "folds": 47, "params": {"h": 60, "n_streak": 3, "vz": 3.0}, "kind": "gold", "symbol": "SUIUSDT", "tf": "5m", "strategy": "streak_vol", "fee_mode": "maker"}
