@@ -2,8 +2,13 @@ name: BT Worker
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    # подстраховка: GitHub троттлит и пропускает частые cron, поэтому частота
+    # повышена, а повторные запуски отсекает гейт по свежести данных
+    - cron: '*/10 * * * *'
   workflow_dispatch:
+  workflow_run:
+    workflows: [BT Worker]
+    types: [completed]
   push:
     branches: [main]
     paths:
@@ -28,45 +33,76 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Gate - skip if a fresh cycle just ran
+        id: gate
+        env:
+          EVT: ${{ github.event_name }}
+        run: |
+          if [ "$EVT" = "workflow_run" ] || [ "$EVT" = "workflow_dispatch" ]; then
+            echo "run=run" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          AGE=$(python3 -c "import json,datetime,pathlib; d=json.loads(pathlib.Path('scalp-lab/results/paper.json').read_text()); print(int((datetime.datetime.utcnow()-datetime.datetime.strptime(d['updated'],'%Y-%m-%dT%H:%M:%SZ')).total_seconds()/60))" 2>/dev/null || echo 9999)
+          echo "data age: ${AGE} min"
+          if [ "$AGE" -lt 30 ]; then
+            echo "run=skip" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=run" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Install deps
+        if: steps.gate.outputs.run == 'run'
         run: pip install pandas numpy requests
 
       - name: Run worker (queue + waves)
+        if: steps.gate.outputs.run == 'run'
         working-directory: scalp-lab
         run: timeout 480 python worker.py --budget 32 > results/worker_log.txt 2> results/worker_err.txt || echo "worker exit nonzero" > results/worker_flag.txt
 
       - name: Run reporter
+        if: steps.gate.outputs.run == 'run'
         working-directory: scalp-lab
         run: python reporter.py > results/reporter_log.txt 2> results/reporter_err.txt || echo "reporter exit nonzero" > results/reporter_flag.txt
 
       - name: Brain (market regime)
+        if: steps.gate.outputs.run == 'run'
         working-directory: scalp-lab
         run: python brain.py > results/brain_log.txt 2> results/brain_err.txt || echo "brain exit nonzero" > results/brain_flag.txt
 
       - name: Reality check
+        if: steps.gate.outputs.run == 'run'
         working-directory: scalp-lab
         run: python reality_check.py > results/reality_log.txt 2> results/reality_err.txt || echo "reality exit nonzero" > results/reality_flag.txt
 
       - name: System status + log
+        if: steps.gate.outputs.run == 'run'
         working-directory: scalp-lab
         run: python status.py > results/status_log.txt 2> results/status_err.txt || echo "status exit nonzero" > results/status_flag.txt
 
       - name: Paper trading (adaptive + brain + reality)
+        if: steps.gate.outputs.run == 'run'
         working-directory: scalp-lab
         run: timeout 180 python paper.py > results/paper_log.txt 2> results/paper_err.txt || echo "paper exit nonzero" > results/paper_flag.txt
 
       - name: Live verification on real Binance data
+        if: steps.gate.outputs.run == 'run'
         working-directory: scalp-lab
         run: timeout 240 python live_check.py > results/livecheck_log.txt 2> results/livecheck_err.txt || echo "live_check exit nonzero" > results/livecheck_flag.txt
 
       - name: Strategy archive (save every developed strategy)
+        if: steps.gate.outputs.run == 'run'
         working-directory: scalp-lab
         run: python strategy_archive.py > results/archive_log.txt 2> results/archive_err.txt || echo "archive exit nonzero" > results/archive_flag.txt
 
       - name: Commit results
+        if: steps.gate.outputs.run == 'run'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git diff --cached --quiet && echo "no changes" || git commit -m "bt: auto results $(date -u +'%m-%d %H:%M')"
           git push || (git fetch origin && git rebase origin/main && git push)
+
+      - name: Rhythm sleep - self-chain heartbeat (workflow_run restarts this workflow on completion)
+        if: steps.gate.outputs.run == 'run' && github.event_name == 'workflow_run'
+        run: sleep 1500
