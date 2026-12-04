@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-04T05:19:11Z",
+ "updated": "2026-12-04T05:45:28Z",
  "stage": "исследование + золото",
  "queue": {
-  "total": 5428,
-  "done": 5428,
+  "total": 5446,
+  "done": 5446,
   "pending": 0,
   "errors": 0,
   "progress_pct": 100.0
  },
  "gold": {
-  "checked": 906,
+  "checked": 924,
   "passed": 22,
   "passed_list": [
    {
@@ -104,17 +104,17 @@
  },
  "brain": {
   "regimes": {
-   "range": 3,
-   "calm": 3,
+   "range": 4,
+   "calm": 2,
    "trend": 1
   },
   "learned": {
-   "meanrev:range": 0.85,
-   "meanrev:calm": 0.309,
+   "meanrev:range": 0.741,
+   "meanrev:calm": 0.144,
    "meanrev:spike": -0.422,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": 0.386,
+   "meanrev:trend": 0.277,
    "meanrev:chop": -0.022
   },
   "confidence_pct": {
@@ -129,15 +129,15 @@
  },
  "reality": {
   "mult": 1.0,
-  "drawdown_pct": 2.51,
+  "drawdown_pct": 2.33,
   "alerts": []
  },
  "paper": {
-  "equity": 1805.94,
-  "pnl_pct": 80.59,
-  "winrate": 67.8,
-  "n_trades": 233,
-  "open": 2,
+  "equity": 1809.16,
+  "pnl_pct": 80.92,
+  "winrate": 67.9,
+  "n_trades": 234,
+  "open": 1,
   "portfolio": [
    {
     "key": "vol_burst_revert-ARBUSDT-15m",
@@ -151,7 +151,7 @@
     "weight": 1.95,
     "fit": 1.3,
     "gold": true,
-    "signal": -1.0
+    "signal": 0.0
    },
    {
     "key": "wick_vol-OPUSDT-15m",
@@ -176,8 +176,8 @@
    },
    {
     "key": "wick_vol-FILUSDT-5m",
-    "weight": 1.482,
-    "fit": 1.3,
+    "weight": 0.821,
+    "fit": 0.72,
     "gold": false,
     "signal": 0.0
    },
