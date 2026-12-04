@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -2.22, "base_pf": 0.982, "neighbor_median_sharpe": -2.17, "n_neighbors": 4, "sharpe_half1": -1.69, "sharpe_half2": -2.73, "mc_p5_total": -1.4132, "folds": 32, "params": {"k": 3.0, "n": 50}, "kind": "gold", "symbol": "ARBUSDT", "tf": "1m", "strategy": "bollinger_reversion", "fee_mode": "maker"}

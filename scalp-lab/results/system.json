@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-04T06:38:56Z",
+ "updated": "2026-12-04T13:47:08Z",
  "stage": "исследование + золото",
  "queue": {
-  "total": 5482,
-  "done": 5482,
+  "total": 5500,
+  "done": 5500,
   "pending": 0,
   "errors": 0,
   "progress_pct": 100.0
  },
  "gold": {
-  "checked": 960,
+  "checked": 978,
   "passed": 22,
   "passed_list": [
    {
@@ -104,17 +104,17 @@
  },
  "brain": {
   "regimes": {
-   "range": 3,
-   "calm": 2,
-   "trend": 2
+   "spike": 3,
+   "calm": 3,
+   "range": 1
   },
   "learned": {
-   "meanrev:range": 0.914,
-   "meanrev:calm": 0.351,
-   "meanrev:spike": -0.422,
+   "meanrev:range": 0.549,
+   "meanrev:calm": 0.172,
+   "meanrev:spike": 0.313,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": 0.153,
+   "meanrev:trend": 0.103,
    "meanrev:chop": -0.022
   },
   "confidence_pct": {
@@ -130,7 +130,9 @@
  "reality": {
   "mult": 1.0,
   "drawdown_pct": 2.33,
-  "alerts": []
+  "alerts": [
+   "ЗАВИСШИЕ: 1 позиций открыты >24ч (проверить сигнал/ротацию)"
+  ]
  },
  "paper": {
   "equity": 1809.16,
@@ -176,15 +178,15 @@
    },
    {
     "key": "wick_vol-FILUSDT-5m",
-    "weight": 1.482,
-    "fit": 1.3,
+    "weight": 0.821,
+    "fit": 0.72,
     "gold": false,
     "signal": 0.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.65,
-    "fit": 1.3,
+    "weight": 0.36,
+    "fit": 0.72,
     "gold": false,
     "signal": 0.0
    }
