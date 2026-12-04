@@ -1,11 +1,15 @@
 {
- "updated": "2026-12-04T22:40:21Z",
- "equity": 1870.19,
+ "updated": "2026-12-04T23:07:43Z",
+ "equity": 1794.75,
  "peak": 1968.29,
- "drawdown_pct": 4.98,
- "global_mult": 1.0,
- "alerts": [],
- "actions": [],
+ "drawdown_pct": 8.82,
+ "global_mult": 0.6,
+ "alerts": [
+  "Просадка 8.8% от пика: глобальный размер x0.6"
+ ],
+ "actions": [
+  "risk_off_soft"
+ ],
  "per_strategy": {
   "bb_regime-NEARUSDT-1m": {
    "n_paper": 12,
