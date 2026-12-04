@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T16:55:21Z",
- "equity": 1891.99,
+ "updated": "2026-12-04T17:21:41Z",
+ "equity": 1861.94,
  "peak": 1968.29,
- "drawdown_pct": 3.88,
+ "drawdown_pct": 5.4,
  "global_mult": 1.0,
  "alerts": [],
  "actions": [],
@@ -43,8 +43,8 @@
    "bt_expect_pct": null
   },
   "bb_maker-NEARUSDT-5m": {
-   "n_paper": 61,
-   "avg_paper_pct": 0.784,
+   "n_paper": 62,
+   "avg_paper_pct": 0.204,
    "bt_expect_pct": null
   },
   "wick_vol-FILUSDT-5m": {
