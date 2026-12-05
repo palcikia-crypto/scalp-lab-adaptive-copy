@@ -11,26 +11,26 @@
    "opened": "2026-12-05 10:30:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.49,
-   "last_ts": "2026-12-05 17:15:00",
-   "last_px": 0.101,
+   "last_ts": "2026-12-05 20:00:00",
+   "last_px": 0.1,
    "fund": 0.0,
    "weight": 0.0,
    "shadow": true
   },
-  "vol_burst_revert-ARBUSDT-5m": {
-   "strategy": "vol_burst_revert",
-   "symbol": "ARBUSDT",
+  "wick_vol-FILUSDT-5m": {
+   "strategy": "wick_vol",
+   "symbol": "FILUSDT",
    "tf": "5m",
-   "signal": 1.0,
-   "entry": 0.0982,
-   "opened": "2026-12-05 17:00:00",
+   "signal": -1.0,
+   "entry": 0.3992,
+   "opened": "2026-12-05 18:50:00",
    "fee_mode": "maker",
-   "oos_sharpe": 1.96,
-   "last_ts": "2026-12-05 17:35:00",
-   "last_px": 0.1018,
+   "oos_sharpe": 1.86,
+   "last_ts": "2026-12-05 20:15:00",
+   "last_px": 0.4024,
    "fund": 0.0,
-   "weight": 0.0,
-   "shadow": true
+   "weight": 0.11549999999999999,
+   "shadow": false
   }
  },
  "closed": [
@@ -5026,18 +5026,37 @@
    "closed_ts": "2026-12-05 16:50:00",
    "fee_mode": "maker",
    "reason": "stop loss"
+  },
+  {
+   "key": "vol_burst_revert-ARBUSDT-5m",
+   "strategy": "vol_burst_revert",
+   "symbol": "ARBUSDT",
+   "tf": "5m",
+   "side": "long",
+   "entry": 0.0982,
+   "exit": 0.101,
+   "pnl_pct": 0.0,
+   "pnl_raw_pct": 2.8013,
+   "weight": 0.0,
+   "shadow": true,
+   "fund_pct": 0.0,
+   "opened": "2026-12-05 17:00:00",
+   "closed_ts": "2026-12-05 18:05:00",
+   "fee_mode": "maker",
+   "reason": "flat signal"
   }
  ],
  "seen": {
-  "wick_vol-OPUSDT-15m": "2026-12-05 17:15:00",
-  "spike_bb-BNBUSDT-5m": "2026-12-05 17:35:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-05 17:15:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-05 17:35:00",
-  "wick_vol-FILUSDT-5m": "2026-12-05 17:35:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-05 17:15:00"
+  "wick_vol-OPUSDT-15m": "2026-12-05 20:00:00",
+  "spike_bb-BNBUSDT-5m": "2026-12-05 20:15:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-05 20:00:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-05 20:15:00",
+  "wick_vol-FILUSDT-5m": "2026-12-05 20:15:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-05 20:00:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-05 20:15:00"
  },
- "updated": "2026-12-05T17:40:46Z",
- "runs": 266,
+ "updated": "2026-12-05T20:20:50Z",
+ "runs": 267,
  "alloc": {
   "vol_burst_revert-ARBUSDT-15m": {
    "weight": 0.0,
@@ -5075,6 +5094,15 @@
    "loss_streak": 3,
    "n_recent": 3
   },
+  "bb_maker-NEARUSDT-5m": {
+   "weight": 1.23,
+   "mode": "live",
+   "reason": "стабильный плюс (wr 60%, +4.7%) — размер повышен",
+   "recent_pnl": 4.67,
+   "recent_wr": 60.0,
+   "loss_streak": 2,
+   "n_recent": 10
+  },
   "wick_vol-FILUSDT-5m": {
    "weight": 0.5,
    "mode": "live",
@@ -5097,10 +5125,11 @@
  "brain_fit": {
   "vol_burst_revert-ARBUSDT-15m": 0.96,
   "spike_revert-SUIUSDT-15m": 0.96,
-  "wick_vol-OPUSDT-15m": 0.96,
-  "vol_burst_revert-ARBUSDT-5m": 0.63,
-  "wick_vol-FILUSDT-5m": 0.63,
-  "spike_bb-BNBUSDT-5m": 0.63
+  "wick_vol-OPUSDT-15m": 0.42,
+  "vol_burst_revert-ARBUSDT-5m": 0.77,
+  "bb_maker-NEARUSDT-5m": 0.42,
+  "wick_vol-FILUSDT-5m": 0.77,
+  "spike_bb-BNBUSDT-5m": 0.77
  },
  "reality": {
   "mult": 0.3,
@@ -5129,8 +5158,8 @@
    "weight": 0.0,
    "fit": 0.96,
    "mode": "shadow",
-   "sig_last": "2026-12-05 17:15:00",
-   "sig_pct": 53.69
+   "sig_last": "2026-12-05 20:00:00",
+   "sig_pct": 54.65
   },
   {
    "key": "spike_revert-SUIUSDT-15m",
@@ -5172,8 +5201,8 @@
    "oos_sharpe": 1.65,
    "score": 1.9,
    "signal": 0.0,
-   "weight": 0.351,
-   "fit": 0.96,
+   "weight": 0.154,
+   "fit": 0.42,
    "mode": "live",
    "sig_last": "2026-12-05 06:30:00",
    "sig_pct": 14.25
@@ -5193,12 +5222,34 @@
    "gold": false,
    "oos_sharpe": 1.96,
    "score": 1.66,
-   "signal": 1.0,
+   "signal": 0.0,
    "weight": 0.0,
-   "fit": 0.63,
+   "fit": 0.77,
    "mode": "shadow",
-   "sig_last": "2026-12-05 17:35:00",
-   "sig_pct": 28.29
+   "sig_last": "2026-12-05 18:00:00",
+   "sig_pct": 28.54
+  },
+  {
+   "key": "bb_maker-NEARUSDT-5m",
+   "strategy": "bb_maker",
+   "symbol": "NEARUSDT",
+   "tf": "5m",
+   "median_sharpe": 1.35,
+   "runs": 11,
+   "params": {
+    "k": 2.66,
+    "n": 50
+   },
+   "fee_mode": "maker",
+   "gold": false,
+   "oos_sharpe": 1.7,
+   "score": 1.35,
+   "signal": 0.0,
+   "weight": 0.155,
+   "fit": 0.42,
+   "mode": "live",
+   "sig_last": "2026-12-05 14:00:00",
+   "sig_pct": 38.71
   },
   {
    "key": "wick_vol-FILUSDT-5m",
@@ -5217,11 +5268,11 @@
    "oos_sharpe": 1.86,
    "score": 1.15,
    "signal": -1.0,
-   "weight": 0.095,
-   "fit": 0.63,
+   "weight": 0.115,
+   "fit": 0.77,
    "mode": "live",
-   "sig_last": "2026-12-05 17:35:00",
-   "sig_pct": 48.14
+   "sig_last": "2026-12-05 20:15:00",
+   "sig_pct": 49.73
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
@@ -5241,8 +5292,8 @@
    "oos_sharpe": 0.84,
    "score": 0.82,
    "signal": 0.0,
-   "weight": 0.095,
-   "fit": 0.63,
+   "weight": 0.115,
+   "fit": 0.77,
    "mode": "live",
    "sig_last": "2026-12-05 15:30:00",
    "sig_pct": 18.31
@@ -5255,18 +5306,18 @@
   "equity": 1698.76,
   "pnl_pct": 69.88,
   "open": 2,
-  "shadow_trades": 25,
-  "shadow_open": 2
+  "shadow_trades": 26,
+  "shadow_open": 1
  },
  "filter_stats": {
   "total": 1819,
   "low_trades": 309,
   "low_folds": 0,
   "low_pf": 1390,
-  "low_t": 114,
+  "low_t": 113,
   "low_median": 0,
   "no_params": 0,
-  "admitted": 6
+  "admitted": 7
  },
  "candidates": [
   {
