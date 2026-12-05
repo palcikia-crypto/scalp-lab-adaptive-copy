@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T14:39:24Z",
- "equity": 1712.38,
+ "updated": "2026-12-05T15:05:15Z",
+ "equity": 1706.54,
  "peak": 1968.29,
- "drawdown_pct": 13.0,
+ "drawdown_pct": 13.3,
  "global_mult": 0.3,
  "alerts": [
-  "ПРОСАДКА 13.0% от пика: глобальный размер x0.3"
+  "ПРОСАДКА 13.3% от пика: глобальный размер x0.3"
  ],
  "actions": [
   "risk_off_hard"
@@ -57,8 +57,8 @@
    "bt_expect_pct": null
   },
   "wick_vol-FILUSDT-5m": {
-   "n_paper": 25,
-   "avg_paper_pct": 0.144,
+   "n_paper": 26,
+   "avg_paper_pct": -0.589,
    "bt_expect_pct": null
   }
  }
