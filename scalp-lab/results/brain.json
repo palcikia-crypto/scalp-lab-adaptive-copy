@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:34:46Z",
+ "updated": "2026-12-05T00:01:31Z",
  "regimes": {
   "spike": [
    "vol_burst_revert-ARBUSDT-15m",
@@ -14,60 +14,60 @@
  "regime_detail": {
   "ARBUSDT-15m": {
    "regime": "spike",
-   "vol": 3.61,
-   "trend_score": 0.865,
+   "vol": 3.64,
+   "trend_score": 0.917,
    "spike_score": 0.133
   },
   "SUIUSDT-15m": {
    "regime": "spike",
-   "vol": 4.25,
-   "trend_score": 0.726,
+   "vol": 4.36,
+   "trend_score": 0.915,
    "spike_score": 0.167
   },
   "OPUSDT-15m": {
    "regime": "spike",
-   "vol": 3.98,
-   "trend_score": 0.874,
+   "vol": 4.0,
+   "trend_score": 0.91,
    "spike_score": 0.133
   },
   "ARBUSDT-5m": {
    "regime": "spike",
-   "vol": 6.97,
-   "trend_score": -0.366,
+   "vol": 7.01,
+   "trend_score": -0.369,
    "spike_score": 0.167
   },
   "NEARUSDT-5m": {
    "regime": "spike",
-   "vol": 6.31,
-   "trend_score": -0.667,
+   "vol": 6.34,
+   "trend_score": -0.677,
    "spike_score": 0.133
   },
   "FILUSDT-5m": {
    "regime": "spike",
-   "vol": 7.97,
-   "trend_score": -0.301,
-   "spike_score": 0.267
+   "vol": 8.0,
+   "trend_score": -0.296,
+   "spike_score": 0.3
   },
   "BNBUSDT-5m": {
    "regime": "spike",
-   "vol": 8.58,
-   "trend_score": -0.627,
-   "spike_score": 0.2
+   "vol": 8.63,
+   "trend_score": -0.595,
+   "spike_score": 0.233
   }
  },
  "fit": {
-  "vol_burst_revert-ARBUSDT-15m": 0.96,
-  "spike_revert-SUIUSDT-15m": 0.96,
-  "wick_vol-OPUSDT-15m": 0.96,
-  "vol_burst_revert-ARBUSDT-5m": 0.96,
-  "bb_maker-NEARUSDT-5m": 0.96,
-  "wick_vol-FILUSDT-5m": 0.96,
-  "spike_bb-BNBUSDT-5m": 0.96
+  "vol_burst_revert-ARBUSDT-15m": 0.56,
+  "spike_revert-SUIUSDT-15m": 0.56,
+  "wick_vol-OPUSDT-15m": 0.56,
+  "vol_burst_revert-ARBUSDT-5m": 0.56,
+  "bb_maker-NEARUSDT-5m": 0.56,
+  "wick_vol-FILUSDT-5m": 0.56,
+  "spike_bb-BNBUSDT-5m": 0.56
  },
  "learned": {
   "meanrev:range": 0.73,
   "meanrev:calm": 0.693,
-  "meanrev:spike": 0.056,
+  "meanrev:spike": -0.06,
   "trend:trend": 0.069,
   "trend:range": 0.069,
   "meanrev:trend": 0.175,

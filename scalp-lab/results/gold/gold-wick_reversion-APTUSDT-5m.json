@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -9.33, "base_pf": 0.918, "neighbor_median_sharpe": -9.33, "n_neighbors": 4, "sharpe_half1": -8.98, "sharpe_half2": -9.66, "mc_p5_total": -9.6139, "folds": 47, "params": {"h": 30, "w": 0.5}, "kind": "gold", "symbol": "APTUSDT", "tf": "5m", "strategy": "wick_reversion", "fee_mode": "maker"}
