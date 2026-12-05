@@ -1,72 +1,68 @@
 {
- "updated": "2026-12-05T20:20:35Z",
+ "updated": "2026-12-05T20:46:36Z",
  "regimes": {
-  "spike": [
-   "vol_burst_revert-ARBUSDT-15m",
-   "spike_revert-SUIUSDT-15m"
-  ],
   "trend": [
+   "vol_burst_revert-ARBUSDT-15m",
+   "spike_revert-SUIUSDT-15m",
    "wick_vol-OPUSDT-15m",
-   "bb_maker-NEARUSDT-5m"
-  ],
-  "calm": [
    "vol_burst_revert-ARBUSDT-5m",
+   "bb_maker-NEARUSDT-5m",
    "wick_vol-FILUSDT-5m",
    "spike_bb-BNBUSDT-5m"
   ]
  },
  "regime_detail": {
   "ARBUSDT-15m": {
-   "regime": "spike",
-   "vol": 2.05,
-   "trend_score": 0.531,
-   "spike_score": 0.1
+   "regime": "trend",
+   "vol": 1.81,
+   "trend_score": 0.607,
+   "spike_score": 0.067
   },
   "SUIUSDT-15m": {
-   "regime": "spike",
-   "vol": 1.96,
-   "trend_score": 0.647,
-   "spike_score": 0.1
+   "regime": "trend",
+   "vol": 1.76,
+   "trend_score": 0.735,
+   "spike_score": 0.067
   },
   "OPUSDT-15m": {
    "regime": "trend",
-   "vol": 1.93,
-   "trend_score": 0.33,
-   "spike_score": 0.067
+   "vol": 1.73,
+   "trend_score": 0.48,
+   "spike_score": 0.033
   },
   "ARBUSDT-5m": {
-   "regime": "calm",
-   "vol": 0.92,
-   "trend_score": 0.124,
+   "regime": "trend",
+   "vol": 1.0,
+   "trend_score": 0.482,
    "spike_score": 0.0
   },
   "NEARUSDT-5m": {
    "regime": "trend",
-   "vol": 0.92,
-   "trend_score": 0.332,
+   "vol": 0.81,
+   "trend_score": 0.93,
    "spike_score": 0.0
   },
   "FILUSDT-5m": {
-   "regime": "calm",
-   "vol": 0.7,
-   "trend_score": 0.011,
+   "regime": "trend",
+   "vol": 0.71,
+   "trend_score": 0.282,
    "spike_score": 0.0
   },
   "BNBUSDT-5m": {
-   "regime": "calm",
-   "vol": 0.72,
-   "trend_score": 0.21,
+   "regime": "trend",
+   "vol": 0.61,
+   "trend_score": 0.421,
    "spike_score": 0.0
   }
  },
  "fit": {
-  "vol_burst_revert-ARBUSDT-15m": 0.96,
-  "spike_revert-SUIUSDT-15m": 0.96,
+  "vol_burst_revert-ARBUSDT-15m": 0.42,
+  "spike_revert-SUIUSDT-15m": 0.42,
   "wick_vol-OPUSDT-15m": 0.42,
-  "vol_burst_revert-ARBUSDT-5m": 0.77,
+  "vol_burst_revert-ARBUSDT-5m": 0.42,
   "bb_maker-NEARUSDT-5m": 0.42,
-  "wick_vol-FILUSDT-5m": 0.77,
-  "spike_bb-BNBUSDT-5m": 0.77
+  "wick_vol-FILUSDT-5m": 0.42,
+  "spike_bb-BNBUSDT-5m": 0.42
  },
  "learned": {
   "meanrev:range": -0.48,
@@ -74,7 +70,7 @@
   "meanrev:spike": 0.341,
   "trend:trend": 0.069,
   "trend:range": 0.069,
-  "meanrev:trend": 0.172,
+  "meanrev:trend": -0.119,
   "meanrev:chop": -0.267
  }
 }
