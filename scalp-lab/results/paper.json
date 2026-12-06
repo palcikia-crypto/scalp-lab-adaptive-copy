@@ -11,8 +11,8 @@
    "opened": "2026-12-06 10:20:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.37,
-   "last_ts": "2026-12-06 10:20:00",
-   "last_px": 2.888,
+   "last_ts": "2026-12-06 10:45:00",
+   "last_px": 2.904,
    "fund": 0.0,
    "weight": 0.29662499999999997,
    "shadow": false
@@ -5176,16 +5176,16 @@
   }
  ],
  "seen": {
-  "wick_vol-OPUSDT-15m": "2026-12-06 10:00:00",
-  "spike_bb-BNBUSDT-5m": "2026-12-06 10:20:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-06 10:00:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-06 10:20:00",
-  "wick_vol-FILUSDT-5m": "2026-12-06 10:20:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-06 10:00:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-06 10:20:00"
+  "wick_vol-OPUSDT-15m": "2026-12-06 10:30:00",
+  "spike_bb-BNBUSDT-5m": "2026-12-06 10:45:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-06 10:30:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-06 10:45:00",
+  "wick_vol-FILUSDT-5m": "2026-12-06 10:45:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-06 10:30:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-06 10:45:00"
  },
- "updated": "2026-12-06T10:28:09Z",
- "runs": 283,
+ "updated": "2026-12-06T10:54:09Z",
+ "runs": 284,
  "alloc": {
   "vol_burst_revert-ARBUSDT-15m": {
    "weight": 0.0,
@@ -5224,10 +5224,10 @@
    "n_recent": 3
   },
   "bb_maker-NEARUSDT-5m": {
-   "weight": 1.13,
+   "weight": 1.05,
    "mode": "live",
-   "reason": "стабильный плюс (wr 70%, +2.5%) — размер повышен",
-   "recent_pnl": 2.51,
+   "reason": "стабильный плюс (wr 70%, +1.0%) — размер повышен",
+   "recent_pnl": 0.99,
    "recent_wr": 70.0,
    "loss_streak": 0,
    "n_recent": 10
@@ -5254,17 +5254,17 @@
  "brain_fit": {
   "vol_burst_revert-ARBUSDT-15m": 0.72,
   "spike_revert-SUIUSDT-15m": 0.875,
-  "wick_vol-OPUSDT-15m": 0.72,
-  "vol_burst_revert-ARBUSDT-5m": 0.875,
+  "wick_vol-OPUSDT-15m": 0.875,
+  "vol_burst_revert-ARBUSDT-5m": 1.276,
   "bb_maker-NEARUSDT-5m": 0.875,
   "wick_vol-FILUSDT-5m": 0.875,
   "spike_bb-BNBUSDT-5m": 0.875
  },
  "reality": {
   "mult": 0.3,
-  "dd_pct": 13.36,
+  "dd_pct": 13.08,
   "alerts": [
-   "ПРОСАДКА 13.4% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 13.1% от пика: глобальный размер x0.3"
   ]
  },
  "tops": [
@@ -5287,8 +5287,8 @@
    "weight": 0.0,
    "fit": 0.72,
    "mode": "shadow",
-   "sig_last": "2026-12-06 10:00:00",
-   "sig_pct": 59.51
+   "sig_last": "2026-12-06 10:30:00",
+   "sig_pct": 59.69
   },
   {
    "key": "spike_revert-SUIUSDT-15m",
@@ -5330,8 +5330,8 @@
    "oos_sharpe": 1.65,
    "score": 1.9,
    "signal": 0.0,
-   "weight": 0.264,
-   "fit": 0.72,
+   "weight": 0.32,
+   "fit": 0.875,
    "mode": "live",
    "sig_last": "2026-12-05 06:30:00",
    "sig_pct": 14.25
@@ -5353,10 +5353,10 @@
    "score": 1.66,
    "signal": -1.0,
    "weight": 0.0,
-   "fit": 0.875,
+   "fit": 1.276,
    "mode": "shadow",
-   "sig_last": "2026-12-06 10:20:00",
-   "sig_pct": 42.53
+   "sig_last": "2026-12-06 10:45:00",
+   "sig_pct": 42.78
   },
   {
    "key": "bb_maker-NEARUSDT-5m",
@@ -5374,11 +5374,11 @@
    "oos_sharpe": 2.37,
    "score": 1.35,
    "signal": -1.0,
-   "weight": 0.297,
+   "weight": 0.276,
    "fit": 0.875,
    "mode": "live",
-   "sig_last": "2026-12-06 10:20:00",
-   "sig_pct": 60.99
+   "sig_last": "2026-12-06 10:45:00",
+   "sig_pct": 61.24
   },
   {
    "key": "wick_vol-FILUSDT-5m",
