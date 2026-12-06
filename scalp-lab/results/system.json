@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:47:40Z",
+ "updated": "2026-12-06T15:13:41Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6038,
@@ -109,12 +109,12 @@
    "trend": 1
   },
   "learned": {
-   "meanrev:range": 0.049,
-   "meanrev:calm": -0.558,
+   "meanrev:range": 0.048,
+   "meanrev:calm": -0.622,
    "meanrev:spike": 0.116,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": -0.408,
+   "meanrev:trend": -0.388,
    "meanrev:chop": -0.101
   },
   "confidence_pct": {
@@ -139,7 +139,7 @@
   "pnl_pct": 69.45,
   "winrate": 65.4,
   "n_trades": 263,
-  "open": 2,
+  "open": 4,
   "portfolio": [
    {
     "key": "vol_burst_revert-ARBUSDT-15m",
