@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:29:36Z",
+ "updated": "2026-12-06T13:55:38Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6038,
@@ -105,16 +105,16 @@
  "brain": {
   "regimes": {
    "range": 4,
-   "spike": 1,
+   "calm": 1,
    "trend": 2
   },
   "learned": {
-   "meanrev:range": 0.157,
-   "meanrev:calm": 0.117,
+   "meanrev:range": 0.147,
+   "meanrev:calm": -0.05,
    "meanrev:spike": 0.116,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": -0.488,
+   "meanrev:trend": -0.496,
    "meanrev:chop": -0.101
   },
   "confidence_pct": {
@@ -144,7 +144,7 @@
    {
     "key": "vol_burst_revert-ARBUSDT-15m",
     "weight": 0.0,
-    "fit": 0.63,
+    "fit": 1.3,
     "gold": false,
     "signal": -1.0
    },
@@ -171,7 +171,7 @@
    },
    {
     "key": "bb_maker-NEARUSDT-5m",
-    "weight": 0.41,
+    "weight": 0.195,
     "fit": 1.3,
     "gold": false,
     "signal": -1.0
