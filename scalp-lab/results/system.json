@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:03:26Z",
+ "updated": "2026-12-07T13:28:55Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6038,
@@ -105,16 +105,15 @@
  "brain": {
   "regimes": {
    "calm": 2,
-   "range": 1,
-   "trend": 1
+   "range": 2
   },
   "learned": {
-   "meanrev:range": -0.072,
-   "meanrev:calm": -0.005,
+   "meanrev:range": -0.093,
+   "meanrev:calm": 0.069,
    "meanrev:spike": 0.116,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": -0.021,
+   "meanrev:trend": 0.088,
    "meanrev:chop": -0.101
   },
   "confidence_pct": {
@@ -143,8 +142,8 @@
   "portfolio": [
    {
     "key": "wick_vol-OPUSDT-15m",
-    "weight": 0.476,
-    "fit": 1.3,
+    "weight": 0.386,
+    "fit": 1.054,
     "gold": true,
     "signal": 0.0
    },
@@ -157,15 +156,15 @@
    },
    {
     "key": "bollinger_reversion-NEARUSDT-5m",
-    "weight": 0.448,
-    "fit": 1.3,
+    "weight": 0.173,
+    "fit": 0.501,
     "gold": false,
     "signal": 1.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.131,
-    "fit": 0.875,
+    "weight": 0.158,
+    "fit": 1.054,
     "gold": false,
     "signal": 0.0
    }
