@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:21:38Z",
+ "updated": "2026-12-07T11:47:06Z",
  "regimes": {
   "calm": [
    "wick_vol-OPUSDT-15m",
@@ -15,38 +15,38 @@
  "regime_detail": {
   "OPUSDT-15m": {
    "regime": "calm",
-   "vol": 0.42,
-   "trend_score": -0.026,
+   "vol": 0.4,
+   "trend_score": 0.075,
    "spike_score": 0.0
   },
   "ARBUSDT-5m": {
    "regime": "range",
-   "vol": 0.62,
-   "trend_score": -0.24,
+   "vol": 0.6,
+   "trend_score": -0.241,
    "spike_score": 0.0
   },
   "NEARUSDT-5m": {
    "regime": "calm",
-   "vol": 0.58,
-   "trend_score": 0.022,
+   "vol": 0.57,
+   "trend_score": 0.086,
    "spike_score": 0.0
   },
   "BNBUSDT-5m": {
    "regime": "trend",
-   "vol": 0.33,
-   "trend_score": 0.549,
+   "vol": 0.4,
+   "trend_score": 0.687,
    "spike_score": 0.0
   }
  },
  "fit": {
   "wick_vol-OPUSDT-15m": 1.3,
-  "vol_burst_revert-ARBUSDT-5m": 1.3,
+  "vol_burst_revert-ARBUSDT-5m": 1.289,
   "bollinger_reversion-NEARUSDT-5m": 1.3,
   "spike_bb-BNBUSDT-5m": 0.42
  },
  "learned": {
-  "meanrev:range": 0.006,
-  "meanrev:calm": 0.143,
+  "meanrev:range": 0.002,
+  "meanrev:calm": 0.146,
   "meanrev:spike": 0.116,
   "trend:trend": 0.069,
   "trend:range": 0.069,
