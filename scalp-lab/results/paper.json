@@ -11,8 +11,8 @@
    "opened": "2026-12-07 16:00:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.65,
-   "last_ts": "2026-12-07 23:00:00",
-   "last_px": 0.0636,
+   "last_ts": "2026-12-07 23:30:00",
+   "last_px": 0.0635,
    "fund": 0.0,
    "weight": 0.32025,
    "shadow": false
@@ -26,8 +26,8 @@
    "opened": "2026-12-07 22:05:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.37,
-   "last_ts": "2026-12-07 23:25:00",
-   "last_px": 2.935,
+   "last_ts": "2026-12-07 23:50:00",
+   "last_px": 2.938,
    "fund": 0.0,
    "weight": 0.195,
    "shadow": false
@@ -41,8 +41,8 @@
    "opened": "2026-12-07 23:05:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.86,
-   "last_ts": "2026-12-07 23:25:00",
-   "last_px": 0.4056,
+   "last_ts": "2026-12-07 23:50:00",
+   "last_px": 0.4029,
    "fund": 0.0,
    "weight": 0.0,
    "shadow": true
@@ -5370,16 +5370,16 @@
   }
  ],
  "seen": {
-  "wick_vol-OPUSDT-15m": "2026-12-07 23:00:00",
-  "spike_bb-BNBUSDT-5m": "2026-12-07 23:25:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-07 23:25:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-07 23:00:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-07 23:00:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-07 23:25:00",
-  "wick_vol-FILUSDT-5m": "2026-12-07 23:25:00"
+  "wick_vol-OPUSDT-15m": "2026-12-07 23:30:00",
+  "spike_bb-BNBUSDT-5m": "2026-12-07 23:50:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-07 23:50:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-07 23:30:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-07 23:30:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-07 23:50:00",
+  "wick_vol-FILUSDT-5m": "2026-12-07 23:50:00"
  },
- "updated": "2026-12-07T23:30:13Z",
- "runs": 326,
+ "updated": "2026-12-07T23:56:24Z",
+ "runs": 327,
  "alloc": {
   "vol_burst_revert-ARBUSDT-15m": {
    "weight": 0.0,
@@ -5527,8 +5527,8 @@
    "weight": 0.32,
    "fit": 0.875,
    "mode": "live",
-   "sig_last": "2026-12-07 23:00:00",
-   "sig_pct": 14.07
+   "sig_last": "2026-12-07 23:30:00",
+   "sig_pct": 14.25
   },
   {
    "key": "vol_burst_revert-ARBUSDT-5m",
@@ -5571,7 +5571,7 @@
    "weight": 0.131,
    "fit": 0.875,
    "mode": "live",
-   "sig_last": "2026-12-07 23:25:00",
+   "sig_last": "2026-12-07 23:50:00",
    "sig_pct": 59.45
   },
   {
@@ -5594,8 +5594,8 @@
    "weight": 0.0,
    "fit": 0.875,
    "mode": "shadow",
-   "sig_last": "2026-12-07 23:25:00",
-   "sig_pct": 56.33
+   "sig_last": "2026-12-07 23:50:00",
+   "sig_pct": 56.58
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
