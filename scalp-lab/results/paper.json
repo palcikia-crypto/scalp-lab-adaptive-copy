@@ -5328,14 +5328,14 @@
   }
  ],
  "seen": {
-  "wick_vol-OPUSDT-15m": "2026-12-08 07:30:00",
-  "spike_bb-BNBUSDT-5m": "2026-12-08 07:40:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-08 07:30:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-08 07:30:00",
-  "wick_vol-APTUSDT-15m": "2026-12-08 07:30:00"
+  "wick_vol-OPUSDT-15m": "2026-12-08 07:45:00",
+  "spike_bb-BNBUSDT-5m": "2026-12-08 08:05:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-08 07:45:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-08 07:45:00",
+  "wick_vol-APTUSDT-15m": "2026-12-08 07:45:00"
  },
- "updated": "2026-12-08T07:47:56Z",
- "runs": 337,
+ "updated": "2026-12-08T08:13:43Z",
+ "runs": 338,
  "alloc": {
   "wick_vol-APTUSDT-15m": {
    "weight": 0.5,
