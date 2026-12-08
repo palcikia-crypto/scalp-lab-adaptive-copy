@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T03:51:45Z",
+ "updated": "2026-12-08T07:47:31Z",
  "stage": "исследование + золото",
  "queue": {
-  "total": 6038,
-  "done": 6038,
+  "total": 6048,
+  "done": 6048,
   "pending": 0,
   "errors": 0,
   "progress_pct": 100.0
@@ -105,16 +105,15 @@
  "brain": {
   "regimes": {
    "range": 5,
-   "calm": 1,
-   "trend": 1
+   "calm": 2
   },
   "learned": {
-   "meanrev:range": 0.039,
-   "meanrev:calm": -0.49,
+   "meanrev:range": -0.066,
+   "meanrev:calm": -0.13,
    "meanrev:spike": 0.116,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": -0.345,
+   "meanrev:trend": -0.337,
    "meanrev:chop": -0.101
   },
   "confidence_pct": {
@@ -137,8 +136,8 @@
  "paper": {
   "equity": 1717.26,
   "pnl_pct": 71.73,
-  "winrate": 65.0,
-  "n_trades": 266,
+  "winrate": 65.3,
+  "n_trades": 265,
   "open": 1,
   "portfolio": [
    {
@@ -181,7 +180,7 @@
     "weight": 0.0,
     "fit": 0.77,
     "gold": false,
-    "signal": 1.0
+    "signal": -1.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
