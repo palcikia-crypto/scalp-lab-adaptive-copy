@@ -1,22 +1,7 @@
 {
  "capital_start": 1000,
- "equity": 1718.688633329721,
+ "equity": 1717.2554974672391,
  "positions": {
-  "bb_maker-NEARUSDT-5m": {
-   "strategy": "bb_maker",
-   "symbol": "NEARUSDT",
-   "tf": "5m",
-   "signal": -1.0,
-   "entry": 2.913,
-   "opened": "2026-12-07 22:05:00",
-   "fee_mode": "maker",
-   "oos_sharpe": 2.37,
-   "last_ts": "2026-12-08 00:40:00",
-   "last_px": 2.937,
-   "fund": 0.0,
-   "weight": 0.195,
-   "shadow": false
-  },
   "wick_vol-FILUSDT-5m": {
    "strategy": "wick_vol",
    "symbol": "FILUSDT",
@@ -26,31 +11,14 @@
    "opened": "2026-12-07 23:05:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.86,
-   "last_ts": "2026-12-08 00:40:00",
-   "last_px": 0.4022,
+   "last_ts": "2026-12-08 01:05:00",
+   "last_px": 0.4008,
    "fund": 0.0,
    "weight": 0.0,
    "shadow": true
   }
  },
  "closed": [
-  {
-   "key": "bb_maker-DOTUSDT-1m",
-   "strategy": "bb_maker",
-   "symbol": "DOTUSDT",
-   "tf": "1m",
-   "side": "long",
-   "entry": 0.897,
-   "exit": 0.9,
-   "pnl_pct": 0.2844,
-   "opened": "2026-11-07 16:19:00",
-   "closed_ts": "2026-11-07 16:44:00",
-   "fee_mode": "maker",
-   "reason": "flat signal",
-   "weight": 1,
-   "pnl_raw_pct": 0.2844,
-   "fund_pct": 0
-  },
   {
    "key": "bb_maker-DOTUSDT-1m",
    "strategy": "bb_maker",
@@ -5353,19 +5321,37 @@
    "closed_ts": "2026-12-07 23:45:00",
    "fee_mode": "maker",
    "reason": "flat signal"
+  },
+  {
+   "key": "bb_maker-NEARUSDT-5m",
+   "strategy": "bb_maker",
+   "symbol": "NEARUSDT",
+   "tf": "5m",
+   "side": "short",
+   "entry": 2.913,
+   "exit": 2.924,
+   "pnl_pct": -0.0834,
+   "pnl_raw_pct": -0.4276,
+   "weight": 0.195,
+   "shadow": false,
+   "fund_pct": 0.0,
+   "opened": "2026-12-07 22:05:00",
+   "closed_ts": "2026-12-08 00:55:00",
+   "fee_mode": "maker",
+   "reason": "flat signal"
   }
  ],
  "seen": {
-  "wick_vol-OPUSDT-15m": "2026-12-08 00:30:00",
-  "spike_bb-BNBUSDT-5m": "2026-12-08 00:40:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-08 00:40:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-08 00:30:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-08 00:30:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-08 00:40:00",
-  "wick_vol-FILUSDT-5m": "2026-12-08 00:40:00"
+  "wick_vol-OPUSDT-15m": "2026-12-08 00:45:00",
+  "spike_bb-BNBUSDT-5m": "2026-12-08 01:05:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-08 01:05:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-08 00:45:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-08 00:45:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-08 01:05:00",
+  "wick_vol-FILUSDT-5m": "2026-12-08 01:05:00"
  },
- "updated": "2026-12-08T00:48:49Z",
- "runs": 329,
+ "updated": "2026-12-08T01:15:01Z",
+ "runs": 330,
  "alloc": {
   "vol_burst_revert-ARBUSDT-15m": {
    "weight": 0.0,
@@ -5438,7 +5424,7 @@
   "vol_burst_revert-ARBUSDT-5m": 1.3,
   "bb_maker-NEARUSDT-5m": 1.3,
   "wick_vol-FILUSDT-5m": 1.3,
-  "spike_bb-BNBUSDT-5m": 0.77
+  "spike_bb-BNBUSDT-5m": 0.42
  },
  "reality": {
   "mult": 0.3,
@@ -5553,12 +5539,12 @@
    "gold": false,
    "oos_sharpe": 2.37,
    "score": 1.35,
-   "signal": -1.0,
+   "signal": 0.0,
    "weight": 0.195,
    "fit": 1.3,
    "mode": "live",
-   "sig_last": "2026-12-08 00:40:00",
-   "sig_pct": 58.66
+   "sig_last": "2026-12-08 00:50:00",
+   "sig_pct": 58.76
   },
   {
    "key": "wick_vol-FILUSDT-5m",
@@ -5580,8 +5566,8 @@
    "weight": 0.0,
    "fit": 1.3,
    "mode": "shadow",
-   "sig_last": "2026-12-08 00:40:00",
-   "sig_pct": 57.07
+   "sig_last": "2026-12-08 01:05:00",
+   "sig_pct": 57.32
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
@@ -5601,8 +5587,8 @@
    "oos_sharpe": 0.84,
    "score": 0.82,
    "signal": 0.0,
-   "weight": 0.115,
-   "fit": 0.77,
+   "weight": 0.063,
+   "fit": 0.42,
    "mode": "live",
    "sig_last": "2026-12-06 17:30:00",
    "sig_pct": 18.31
@@ -5610,11 +5596,11 @@
  ],
  "stats": {
   "n_trades": 266,
-  "wins": 174,
-  "winrate": 65.4,
-  "equity": 1718.69,
-  "pnl_pct": 71.87,
-  "open": 2,
+  "wins": 173,
+  "winrate": 65.0,
+  "equity": 1717.26,
+  "pnl_pct": 71.73,
+  "open": 1,
   "shadow_trades": 34,
   "shadow_open": 1
  },
