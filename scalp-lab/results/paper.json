@@ -11,8 +11,8 @@
    "opened": "2026-12-09 07:05:00",
    "fee_mode": "maker",
    "oos_sharpe": 0.84,
-   "last_ts": "2026-12-09 09:25:00",
-   "last_px": 448.14,
+   "last_ts": "2026-12-09 09:55:00",
+   "last_px": 447.8,
    "fund": 0.0,
    "weight": 0.058499999999999996,
    "shadow": false
@@ -26,8 +26,8 @@
    "opened": "2026-12-09 08:20:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.79,
-   "last_ts": "2026-12-09 09:25:00",
-   "last_px": 2.786,
+   "last_ts": "2026-12-09 09:55:00",
+   "last_px": 2.794,
    "fund": 0.0,
    "weight": 0.4758,
    "shadow": false
@@ -5364,13 +5364,13 @@
   }
  ],
  "seen": {
-  "wick_vol-OPUSDT-15m": "2026-12-09 09:15:00",
-  "spike_bb-BNBUSDT-5m": "2026-12-09 09:25:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-09 09:25:00",
-  "bollinger_reversion-NEARUSDT-5m": "2026-12-09 09:25:00"
+  "wick_vol-OPUSDT-15m": "2026-12-09 09:45:00",
+  "spike_bb-BNBUSDT-5m": "2026-12-09 09:55:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-09 09:55:00",
+  "bollinger_reversion-NEARUSDT-5m": "2026-12-09 09:55:00"
  },
- "updated": "2026-12-09T09:34:38Z",
- "runs": 377,
+ "updated": "2026-12-09T10:00:22Z",
+ "runs": 378,
  "alloc": {
   "wick_vol-OPUSDT-15m": {
    "weight": 1.25,
@@ -5487,8 +5487,8 @@
    "weight": 0.476,
    "fit": 1.3,
    "mode": "live",
-   "sig_last": "2026-12-09 09:25:00",
-   "sig_pct": 59.65
+   "sig_last": "2026-12-09 09:55:00",
+   "sig_pct": 59.95
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
@@ -5511,8 +5511,8 @@
    "weight": 0.195,
    "fit": 1.3,
    "mode": "live",
-   "sig_last": "2026-12-09 09:25:00",
-   "sig_pct": 19.75
+   "sig_last": "2026-12-09 09:55:00",
+   "sig_pct": 20.05
   }
  ],
  "stats": {
