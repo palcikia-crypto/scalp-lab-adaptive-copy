@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:22:06Z",
+ "updated": "2026-12-11T03:48:01Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6048,
@@ -137,7 +137,7 @@
   "pnl_pct": 67.87,
   "winrate": 66.8,
   "n_trades": 256,
-  "open": 2,
+  "open": 3,
   "portfolio": [
    {
     "key": "spike_revert-SUIUSDT-15m",
@@ -172,7 +172,7 @@
     "weight": 0.131,
     "fit": 0.875,
     "gold": false,
-    "signal": 0.0
+    "signal": 1.0
    },
    {
     "key": "wick_vol-FILUSDT-5m",
