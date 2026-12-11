@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T18:05:51Z",
- "equity": 1682.11,
+ "updated": "2026-12-11T18:32:09Z",
+ "equity": 1682.0,
  "peak": 1968.29,
  "drawdown_pct": 14.54,
  "global_mult": 0.3,
@@ -12,7 +12,7 @@
  ],
  "per_strategy": {
   "bb_maker-NEARUSDT-1m": {
-   "n_paper": 10,
+   "n_paper": 9,
    "avg_paper_pct": 0.599,
    "bt_expect_pct": null
   },
@@ -47,8 +47,8 @@
    "bt_expect_pct": null
   },
   "bb_maker-NEARUSDT-5m": {
-   "n_paper": 83,
-   "avg_paper_pct": 0.14,
+   "n_paper": 84,
+   "avg_paper_pct": 0.029,
    "bt_expect_pct": null
   },
   "wick_vol-FILUSDT-5m": {
