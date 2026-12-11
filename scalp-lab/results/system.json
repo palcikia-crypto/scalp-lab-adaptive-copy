@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:38:19Z",
+ "updated": "2026-12-11T02:04:15Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6048,
@@ -107,7 +107,7 @@
    "range": 7
   },
   "learned": {
-   "meanrev:range": -0.139,
+   "meanrev:range": -0.132,
    "meanrev:calm": -0.642,
    "meanrev:spike": 0.116,
    "trend:trend": 0.069,
@@ -129,16 +129,15 @@
   "mult": 0.3,
   "drawdown_pct": 14.78,
   "alerts": [
-   "ПРОСАДКА 14.8% от пика: глобальный размер x0.3",
-   "ЗАВИСШИЕ: 1 позиций открыты >24ч (проверить сигнал/ротацию)"
+   "ПРОСАДКА 14.8% от пика: глобальный размер x0.3"
   ]
  },
  "paper": {
   "equity": 1677.44,
   "pnl_pct": 67.74,
-  "winrate": 66.5,
-  "n_trades": 257,
-  "open": 4,
+  "winrate": 66.8,
+  "n_trades": 256,
+  "open": 3,
   "portfolio": [
    {
     "key": "spike_revert-SUIUSDT-15m",
@@ -152,7 +151,7 @@
     "weight": 0.0,
     "fit": 0.875,
     "gold": false,
-    "signal": 1.0
+    "signal": 0.0
    },
    {
     "key": "wick_vol-OPUSDT-15m",
