@@ -1,34 +1,29 @@
 {
- "updated": "2026-12-11T00:46:25Z",
- "equity": 1746.68,
+ "updated": "2026-12-11T01:12:22Z",
+ "equity": 1677.44,
  "peak": 1968.29,
- "drawdown_pct": 11.26,
- "global_mult": 0.6,
+ "drawdown_pct": 14.78,
+ "global_mult": 0.3,
  "alerts": [
-  "Просадка 11.3% от пика: глобальный размер x0.6",
+  "ПРОСАДКА 14.8% от пика: глобальный размер x0.3",
   "ЗАВИСШИЕ: 1 позиций открыты >24ч (проверить сигнал/ротацию)"
  ],
  "actions": [
-  "risk_off_soft"
+  "risk_off_hard"
  ],
  "per_strategy": {
   "streak_bb-LTCUSDT-5m": {
-   "n_paper": 11,
+   "n_paper": 10,
    "avg_paper_pct": 0.731,
    "bt_expect_pct": null
   },
-  "vol_burst_revert-ARBUSDT-5m": {
-   "n_paper": 28,
-   "avg_paper_pct": 0.073,
-   "bt_expect_pct": null
-  },
   "bb_maker-NEARUSDT-1m": {
-   "n_paper": 13,
+   "n_paper": 12,
    "avg_paper_pct": 0.599,
    "bt_expect_pct": null
   },
   "bb_regime-NEARUSDT-1m": {
-   "n_paper": 9,
+   "n_paper": 8,
    "avg_paper_pct": 0.782,
    "bt_expect_pct": null
   },
@@ -42,6 +37,11 @@
    "avg_paper_pct": 0.523,
    "bt_expect_pct": null
   },
+  "vol_burst_revert-ARBUSDT-5m": {
+   "n_paper": 28,
+   "avg_paper_pct": 0.132,
+   "bt_expect_pct": null
+  },
   "bollinger_reversion-NEARUSDT-5m": {
    "n_paper": 52,
    "avg_paper_pct": 2.371,
@@ -53,8 +53,8 @@
    "bt_expect_pct": null
   },
   "bb_maker-NEARUSDT-5m": {
-   "n_paper": 78,
-   "avg_paper_pct": -0.344,
+   "n_paper": 80,
+   "avg_paper_pct": -0.568,
    "bt_expect_pct": null
   },
   "wick_vol-FILUSDT-5m": {
@@ -63,8 +63,8 @@
    "bt_expect_pct": null
   },
   "wick_vol-OPUSDT-15m": {
-   "n_paper": 8,
-   "avg_paper_pct": 1.169,
+   "n_paper": 9,
+   "avg_paper_pct": 0.747,
    "bt_expect_pct": null
   }
  }
