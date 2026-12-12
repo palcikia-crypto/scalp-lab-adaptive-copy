@@ -1,2 +1,2 @@
 paper: shadow mode for wick_vol-FILUSDT-5m - 3 убытков подряд / сумма -7.7% — пауза, сигналы пишутся без риска
-paper: equity 1678.35, trades 253, open 1, shadow 47
+paper: equity 1678.35, trades 253, open 3, shadow 47
