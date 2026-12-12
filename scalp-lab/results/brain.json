@@ -1,68 +1,68 @@
 {
- "updated": "2026-12-12T12:22:59Z",
+ "updated": "2026-12-12T12:48:43Z",
  "regimes": {
   "calm": [
-   "spike_revert-SUIUSDT-15m",
-   "bb_maker-NEARUSDT-5m",
-   "spike_bb-BNBUSDT-5m"
+   "spike_revert-SUIUSDT-15m"
   ],
   "trend": [
    "vol_burst_revert-ARBUSDT-15m"
   ],
   "range": [
    "vol_burst_revert-ARBUSDT-5m",
-   "wick_vol-FILUSDT-5m"
+   "bb_maker-NEARUSDT-5m",
+   "wick_vol-FILUSDT-5m",
+   "spike_bb-BNBUSDT-5m"
   ]
  },
  "regime_detail": {
   "SUIUSDT-15m": {
    "regime": "calm",
    "vol": 0.33,
-   "trend_score": 0.041,
+   "trend_score": -0.014,
    "spike_score": 0.0
   },
   "ARBUSDT-15m": {
    "regime": "trend",
-   "vol": 0.3,
-   "trend_score": 0.674,
+   "vol": 0.31,
+   "trend_score": 0.671,
    "spike_score": 0.0
   },
   "ARBUSDT-5m": {
    "regime": "range",
-   "vol": 0.56,
+   "vol": 0.57,
    "trend_score": -1.0,
    "spike_score": 0.0
   },
   "NEARUSDT-5m": {
-   "regime": "calm",
-   "vol": 0.32,
-   "trend_score": 0.097,
+   "regime": "range",
+   "vol": 0.5,
+   "trend_score": -0.427,
    "spike_score": 0.0
   },
   "FILUSDT-5m": {
    "regime": "range",
-   "vol": 0.47,
-   "trend_score": -0.668,
+   "vol": 0.48,
+   "trend_score": -0.931,
    "spike_score": 0.0
   },
   "BNBUSDT-5m": {
-   "regime": "calm",
-   "vol": 0.27,
-   "trend_score": 0.025,
+   "regime": "range",
+   "vol": 0.34,
+   "trend_score": -0.41,
    "spike_score": 0.0
   }
  },
  "fit": {
-  "spike_revert-SUIUSDT-15m": 1.155,
+  "spike_revert-SUIUSDT-15m": 1.236,
   "vol_burst_revert-ARBUSDT-15m": 0.601,
-  "vol_burst_revert-ARBUSDT-5m": 0.875,
-  "bb_maker-NEARUSDT-5m": 1.155,
-  "wick_vol-FILUSDT-5m": 0.875,
-  "spike_bb-BNBUSDT-5m": 1.155
+  "vol_burst_revert-ARBUSDT-5m": 0.884,
+  "bb_maker-NEARUSDT-5m": 0.884,
+  "wick_vol-FILUSDT-5m": 0.884,
+  "spike_bb-BNBUSDT-5m": 0.884
  },
  "learned": {
-  "meanrev:range": -0.071,
-  "meanrev:calm": 0.006,
+  "meanrev:range": -0.034,
+  "meanrev:calm": 0.024,
   "meanrev:spike": 0.116,
   "trend:trend": 0.069,
   "trend:range": 0.069,
