@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:05:27Z",
+ "updated": "2026-12-12T08:31:11Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6048,
@@ -104,17 +104,17 @@
  },
  "brain": {
   "regimes": {
-   "range": 6,
+   "range": 4,
    "trend": 1,
    "calm": 1
   },
   "learned": {
-   "meanrev:range": -0.103,
-   "meanrev:calm": -0.013,
+   "meanrev:range": -0.061,
+   "meanrev:calm": 0.011,
    "meanrev:spike": 0.116,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": 0.022,
+   "meanrev:trend": 0.014,
    "meanrev:chop": -0.101
   },
   "confidence_pct": {
@@ -129,71 +129,57 @@
  },
  "reality": {
   "mult": 0.3,
-  "drawdown_pct": 14.54,
+  "drawdown_pct": 14.73,
   "alerts": [
-   "ПРОСАДКА 14.5% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 14.7% от пика: глобальный размер x0.3"
   ]
  },
  "paper": {
-  "equity": 1682.0,
-  "pnl_pct": 68.2,
-  "winrate": 65.5,
-  "n_trades": 255,
+  "equity": 1678.32,
+  "pnl_pct": 67.83,
+  "winrate": 64.2,
+  "n_trades": 254,
   "open": 2,
   "portfolio": [
    {
     "key": "spike_revert-SUIUSDT-15m",
-    "weight": 0.206,
-    "fit": 0.686,
-    "gold": true,
-    "signal": 0.0
-   },
-   {
-    "key": "wick_vol-APTUSDT-15m",
-    "weight": 0.131,
+    "weight": 0.263,
     "fit": 0.875,
-    "gold": false,
+    "gold": true,
     "signal": 0.0
    },
    {
     "key": "vol_burst_revert-ARBUSDT-15m",
     "weight": 0.0,
-    "fit": 0.875,
-    "gold": false,
-    "signal": 0.0
-   },
-   {
-    "key": "wick_vol-OPUSDT-15m",
-    "weight": 0.31,
-    "fit": 0.875,
-    "gold": true,
-    "signal": 0.0
-   },
-   {
-    "key": "vol_burst_revert-ARBUSDT-5m",
-    "weight": 0.115,
-    "fit": 0.77,
+    "fit": 0.704,
     "gold": false,
     "signal": -1.0
    },
    {
-    "key": "bb_maker-NEARUSDT-5m",
+    "key": "vol_burst_revert-ARBUSDT-5m",
     "weight": 0.131,
     "fit": 0.875,
     "gold": false,
-    "signal": 0.0
+    "signal": 1.0
+   },
+   {
+    "key": "bb_maker-NEARUSDT-5m",
+    "weight": 0.147,
+    "fit": 0.982,
+    "gold": false,
+    "signal": 1.0
    },
    {
     "key": "wick_vol-FILUSDT-5m",
     "weight": 0.0,
-    "fit": 0.77,
+    "fit": 0.875,
     "gold": false,
-    "signal": -1.0
+    "signal": 0.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.115,
-    "fit": 0.77,
+    "weight": 0.131,
+    "fit": 0.875,
     "gold": false,
     "signal": 0.0
    }
