@@ -1,72 +1,72 @@
 {
- "updated": "2026-12-12T10:14:19Z",
+ "updated": "2026-12-12T10:40:04Z",
  "regimes": {
   "calm": [
    "spike_revert-SUIUSDT-15m",
-   "bb_maker-NEARUSDT-5m"
+   "bb_maker-NEARUSDT-5m",
+   "spike_bb-BNBUSDT-5m"
   ],
   "trend": [
    "vol_burst_revert-ARBUSDT-15m"
   ],
   "range": [
    "vol_burst_revert-ARBUSDT-5m",
-   "wick_vol-FILUSDT-5m",
-   "spike_bb-BNBUSDT-5m"
+   "wick_vol-FILUSDT-5m"
   ]
  },
  "regime_detail": {
   "SUIUSDT-15m": {
    "regime": "calm",
-   "vol": 0.32,
-   "trend_score": -0.13,
+   "vol": 0.31,
+   "trend_score": 0.023,
    "spike_score": 0.0
   },
   "ARBUSDT-15m": {
    "regime": "trend",
-   "vol": 0.24,
-   "trend_score": 0.688,
+   "vol": 0.21,
+   "trend_score": 0.717,
    "spike_score": 0.0
   },
   "ARBUSDT-5m": {
    "regime": "range",
-   "vol": 0.62,
+   "vol": 0.43,
    "trend_score": -1.0,
    "spike_score": 0.0
   },
   "NEARUSDT-5m": {
    "regime": "calm",
-   "vol": 0.54,
-   "trend_score": 0.032,
+   "vol": 0.46,
+   "trend_score": 0.03,
    "spike_score": 0.0
   },
   "FILUSDT-5m": {
    "regime": "range",
-   "vol": 0.44,
-   "trend_score": -0.674,
+   "vol": 0.36,
+   "trend_score": -0.628,
    "spike_score": 0.0
   },
   "BNBUSDT-5m": {
-   "regime": "range",
-   "vol": 0.49,
-   "trend_score": -0.197,
+   "regime": "calm",
+   "vol": 0.31,
+   "trend_score": 0.076,
    "spike_score": 0.0
   }
  },
  "fit": {
-  "spike_revert-SUIUSDT-15m": 1.217,
-  "vol_burst_revert-ARBUSDT-15m": 0.618,
+  "spike_revert-SUIUSDT-15m": 1.164,
+  "vol_burst_revert-ARBUSDT-15m": 0.611,
   "vol_burst_revert-ARBUSDT-5m": 0.875,
-  "bb_maker-NEARUSDT-5m": 1.217,
+  "bb_maker-NEARUSDT-5m": 1.164,
   "wick_vol-FILUSDT-5m": 0.875,
-  "spike_bb-BNBUSDT-5m": 0.875
+  "spike_bb-BNBUSDT-5m": 1.164
  },
  "learned": {
-  "meanrev:range": -0.066,
-  "meanrev:calm": 0.011,
+  "meanrev:range": -0.071,
+  "meanrev:calm": 0.006,
   "meanrev:spike": 0.116,
   "trend:trend": 0.069,
   "trend:range": 0.069,
-  "meanrev:trend": 0.003,
+  "meanrev:trend": 0.002,
   "meanrev:chop": -0.101
  }
 }
