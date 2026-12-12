@@ -1,88 +1,72 @@
 {
- "updated": "2026-12-11T21:36:33Z",
+ "updated": "2026-12-12T08:05:37Z",
  "regimes": {
-  "trend": [
-   "spike_revert-SUIUSDT-15m"
-  ],
   "range": [
-   "wick_vol-APTUSDT-15m",
-   "vol_burst_revert-ARBUSDT-15m",
-   "wick_vol-OPUSDT-15m",
-   "bb_maker-NEARUSDT-5m"
-  ],
-  "calm": [
+   "spike_revert-SUIUSDT-15m",
    "vol_burst_revert-ARBUSDT-5m",
    "wick_vol-FILUSDT-5m",
    "spike_bb-BNBUSDT-5m"
+  ],
+  "trend": [
+   "vol_burst_revert-ARBUSDT-15m"
+  ],
+  "calm": [
+   "bb_maker-NEARUSDT-5m"
   ]
  },
  "regime_detail": {
   "SUIUSDT-15m": {
-   "regime": "trend",
-   "vol": 0.46,
-   "trend_score": 0.285,
-   "spike_score": 0.0
-  },
-  "APTUSDT-15m": {
    "regime": "range",
-   "vol": 0.45,
-   "trend_score": -0.205,
+   "vol": 0.33,
+   "trend_score": -0.504,
    "spike_score": 0.0
   },
   "ARBUSDT-15m": {
-   "regime": "range",
-   "vol": 0.59,
-   "trend_score": -0.459,
-   "spike_score": 0.0
-  },
-  "OPUSDT-15m": {
-   "regime": "range",
-   "vol": 0.47,
-   "trend_score": -0.766,
+   "regime": "trend",
+   "vol": 0.67,
+   "trend_score": 0.425,
    "spike_score": 0.0
   },
   "ARBUSDT-5m": {
-   "regime": "calm",
-   "vol": 0.51,
-   "trend_score": 0.236,
+   "regime": "range",
+   "vol": 0.31,
+   "trend_score": -0.838,
    "spike_score": 0.0
   },
   "NEARUSDT-5m": {
-   "regime": "range",
-   "vol": 0.73,
-   "trend_score": -0.236,
+   "regime": "calm",
+   "vol": 0.54,
+   "trend_score": -0.144,
    "spike_score": 0.0
   },
   "FILUSDT-5m": {
-   "regime": "calm",
-   "vol": 0.5,
-   "trend_score": 0.155,
+   "regime": "range",
+   "vol": 0.33,
+   "trend_score": -0.945,
    "spike_score": 0.0
   },
   "BNBUSDT-5m": {
-   "regime": "calm",
-   "vol": 0.19,
-   "trend_score": 0.154,
+   "regime": "range",
+   "vol": 0.32,
+   "trend_score": -1.0,
    "spike_score": 0.0
   }
  },
  "fit": {
-  "spike_revert-SUIUSDT-15m": 0.686,
-  "wick_vol-APTUSDT-15m": 0.875,
-  "vol_burst_revert-ARBUSDT-15m": 0.875,
-  "wick_vol-OPUSDT-15m": 0.875,
-  "vol_burst_revert-ARBUSDT-5m": 0.77,
-  "bb_maker-NEARUSDT-5m": 0.875,
-  "wick_vol-FILUSDT-5m": 0.77,
-  "spike_bb-BNBUSDT-5m": 0.77
+  "spike_revert-SUIUSDT-15m": 0.875,
+  "vol_burst_revert-ARBUSDT-15m": 0.704,
+  "vol_burst_revert-ARBUSDT-5m": 0.875,
+  "bb_maker-NEARUSDT-5m": 0.982,
+  "wick_vol-FILUSDT-5m": 0.875,
+  "spike_bb-BNBUSDT-5m": 0.875
  },
  "learned": {
-  "meanrev:range": -0.046,
-  "meanrev:calm": -0.075,
+  "meanrev:range": -0.073,
+  "meanrev:calm": 0.006,
   "meanrev:spike": 0.116,
   "trend:trend": 0.069,
   "trend:range": 0.069,
-  "meanrev:trend": 0.027,
+  "meanrev:trend": 0.018,
   "meanrev:chop": -0.101
  }
 }
