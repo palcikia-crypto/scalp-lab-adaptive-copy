@@ -11,8 +11,8 @@
    "opened": "2026-12-12 08:00:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.49,
-   "last_ts": "2026-12-12 11:30:00",
-   "last_px": 0.0982,
+   "last_ts": "2026-12-12 12:00:00",
+   "last_px": 0.0985,
    "fund": 0.0,
    "weight": 0.10035000000000001,
    "shadow": false
@@ -26,8 +26,8 @@
    "opened": "2026-12-12 09:20:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.96,
-   "last_ts": "2026-12-12 11:50:00",
-   "last_px": 0.0979,
+   "last_ts": "2026-12-12 12:15:00",
+   "last_px": 0.0985,
    "fund": 0.0,
    "weight": 0.13125,
    "shadow": false
@@ -41,8 +41,8 @@
    "opened": "2026-12-12 09:20:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.37,
-   "last_ts": "2026-12-12 11:50:00",
-   "last_px": 2.561,
+   "last_ts": "2026-12-12 12:15:00",
+   "last_px": 2.559,
    "fund": 0.0,
    "weight": 0.09344999999999999,
    "shadow": false
@@ -5414,15 +5414,15 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-12 11:50:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-12 11:50:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-12 11:30:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-12 11:30:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-12 11:50:00",
-  "wick_vol-FILUSDT-5m": "2026-12-12 11:50:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-12 12:15:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-12 12:15:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-12 12:00:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-12 12:00:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-12 12:15:00",
+  "wick_vol-FILUSDT-5m": "2026-12-12 12:15:00"
  },
- "updated": "2026-12-12T11:57:25Z",
- "runs": 436,
+ "updated": "2026-12-12T12:23:09Z",
+ "runs": 437,
  "alloc": {
   "spike_revert-SUIUSDT-15m": {
    "weight": 1.0,
@@ -5481,7 +5481,7 @@
  },
  "brain_fit": {
   "spike_revert-SUIUSDT-15m": 1.155,
-  "vol_burst_revert-ARBUSDT-15m": 0.602,
+  "vol_burst_revert-ARBUSDT-15m": 0.601,
   "vol_burst_revert-ARBUSDT-5m": 0.875,
   "bb_maker-NEARUSDT-5m": 1.155,
   "wick_vol-FILUSDT-5m": 0.875,
@@ -5535,10 +5535,10 @@
    "score": 2.01,
    "signal": 1.0,
    "weight": 0.09,
-   "fit": 0.602,
+   "fit": 0.601,
    "mode": "live",
-   "sig_last": "2026-12-12 11:30:00",
-   "sig_pct": 39.44
+   "sig_last": "2026-12-12 12:00:00",
+   "sig_pct": 39.62
   },
   {
    "key": "vol_burst_revert-ARBUSDT-5m",
@@ -5559,8 +5559,8 @@
    "weight": 0.131,
    "fit": 0.875,
    "mode": "live",
-   "sig_last": "2026-12-12 11:50:00",
-   "sig_pct": 34.79
+   "sig_last": "2026-12-12 12:15:00",
+   "sig_pct": 35.04
   },
   {
    "key": "bb_maker-NEARUSDT-5m",
@@ -5581,8 +5581,8 @@
    "weight": 0.173,
    "fit": 1.155,
    "mode": "live",
-   "sig_last": "2026-12-12 11:50:00",
-   "sig_pct": 62.48
+   "sig_last": "2026-12-12 12:15:00",
+   "sig_pct": 62.73
   },
   {
    "key": "wick_vol-FILUSDT-5m",

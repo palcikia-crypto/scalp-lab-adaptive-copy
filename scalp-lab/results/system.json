@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:57:04Z",
+ "updated": "2026-12-12T12:22:48Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6048,
@@ -150,8 +150,8 @@
    },
    {
     "key": "vol_burst_revert-ARBUSDT-15m",
-    "weight": 0.091,
-    "fit": 0.604,
+    "weight": 0.09,
+    "fit": 0.602,
     "gold": false,
     "signal": 1.0
    },
