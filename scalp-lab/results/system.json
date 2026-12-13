@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:13:12Z",
+ "updated": "2026-12-13T16:38:55Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6048,
@@ -109,7 +109,7 @@
   },
   "learned": {
    "meanrev:range": -0.075,
-   "meanrev:calm": -0.027,
+   "meanrev:calm": -0.006,
    "meanrev:spike": 0.116,
    "trend:trend": 0.069,
    "trend:range": 0.069,
@@ -142,8 +142,8 @@
   "portfolio": [
    {
     "key": "spike_revert-SUIUSDT-15m",
-    "weight": 0.231,
-    "fit": 0.77,
+    "weight": 0.258,
+    "fit": 0.861,
     "gold": true,
     "signal": 0.0
    },
