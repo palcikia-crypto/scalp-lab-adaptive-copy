@@ -1,70 +1,72 @@
 {
- "updated": "2026-12-14T07:56:32Z",
+ "updated": "2026-12-14T08:22:32Z",
  "regimes": {
   "range": [
    "spike_revert-SUIUSDT-15m",
    "vol_burst_revert-ARBUSDT-15m",
-   "wick_vol-OPUSDT-15m",
-   "wick_vol-FILUSDT-5m"
+   "wick_vol-OPUSDT-15m"
   ],
   "calm": [
    "vol_burst_revert-ARBUSDT-5m",
    "spike_bb-BNBUSDT-5m"
+  ],
+  "trend": [
+   "wick_vol-FILUSDT-5m"
   ]
  },
  "regime_detail": {
   "SUIUSDT-15m": {
    "regime": "range",
-   "vol": 0.46,
-   "trend_score": -0.667,
+   "vol": 0.45,
+   "trend_score": -0.727,
    "spike_score": 0.0
   },
   "ARBUSDT-15m": {
    "regime": "range",
-   "vol": 0.79,
-   "trend_score": -0.58,
+   "vol": 0.77,
+   "trend_score": -0.664,
    "spike_score": 0.0
   },
   "OPUSDT-15m": {
    "regime": "range",
-   "vol": 0.62,
-   "trend_score": -0.515,
+   "vol": 0.65,
+   "trend_score": -0.694,
    "spike_score": 0.0
   },
   "ARBUSDT-5m": {
    "regime": "calm",
-   "vol": 1.21,
-   "trend_score": 0.143,
+   "vol": 1.09,
+   "trend_score": 0.189,
    "spike_score": 0.0
   },
   "FILUSDT-5m": {
-   "regime": "range",
-   "vol": 0.8,
-   "trend_score": -0.178,
+   "regime": "trend",
+   "vol": 0.76,
+   "trend_score": 0.285,
    "spike_score": 0.0
   },
   "BNBUSDT-5m": {
    "regime": "calm",
-   "vol": 1.0,
-   "trend_score": -0.069,
+   "vol": 0.98,
+   "trend_score": 0.136,
    "spike_score": 0.0
   }
  },
  "fit": {
-  "spike_revert-SUIUSDT-15m": 1.091,
-  "vol_burst_revert-ARBUSDT-15m": 1.091,
-  "wick_vol-OPUSDT-15m": 1.091,
+  "spike_revert-SUIUSDT-15m": 1.009,
+  "vol_burst_revert-ARBUSDT-15m": 1.009,
+  "wick_vol-OPUSDT-15m": 1.009,
   "vol_burst_revert-ARBUSDT-5m": 0.77,
-  "wick_vol-FILUSDT-5m": 1.091,
+  "wick_vol-FILUSDT-5m": 0.433,
   "spike_bb-BNBUSDT-5m": 0.77
  },
  "learned": {
-  "meanrev:range": -0.016,
-  "meanrev:calm": -0.087,
+  "meanrev:range": -0.029,
+  "meanrev:calm": -0.085,
   "meanrev:spike": 0.116,
   "trend:trend": 0.069,
   "trend:range": 0.069,
-  "meanrev:trend": -0.065,
+  "meanrev:trend": -0.019,
   "meanrev:chop": -0.101
  }
 }
