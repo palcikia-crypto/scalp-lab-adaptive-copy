@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T17:49:52Z",
- "equity": 1666.36,
+ "updated": "2026-12-15T18:15:32Z",
+ "equity": 1667.49,
  "peak": 1968.29,
- "drawdown_pct": 15.34,
+ "drawdown_pct": 15.28,
  "global_mult": 0.3,
  "alerts": [
   "ПРОСАДКА 15.3% от пика: глобальный размер x0.3"
@@ -11,14 +11,9 @@
   "risk_off_hard"
  ],
  "per_strategy": {
-  "spike_revert-SUIUSDT-15m": {
-   "n_paper": 13,
-   "avg_paper_pct": 0.513,
-   "bt_expect_pct": null
-  },
   "bollinger_reversion-NEARUSDT-5m": {
-   "n_paper": 52,
-   "avg_paper_pct": 2.371,
+   "n_paper": 53,
+   "avg_paper_pct": 2.378,
    "bt_expect_pct": null
   },
   "vol_burst_revert-ARBUSDT-5m": {
@@ -29,6 +24,11 @@
   "spike_bb-BNBUSDT-5m": {
    "n_paper": 14,
    "avg_paper_pct": -0.819,
+   "bt_expect_pct": null
+  },
+  "spike_revert-SUIUSDT-15m": {
+   "n_paper": 12,
+   "avg_paper_pct": 0.513,
    "bt_expect_pct": null
   },
   "vol_burst_revert-ARBUSDT-15m": {
