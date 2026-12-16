@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T18:19:13Z",
- "equity": 1671.03,
+ "updated": "2026-12-16T18:45:00Z",
+ "equity": 1669.89,
  "peak": 1968.29,
- "drawdown_pct": 15.1,
+ "drawdown_pct": 15.16,
  "global_mult": 0.3,
  "alerts": [
-  "ПРОСАДКА 15.1% от пика: глобальный размер x0.3",
+  "ПРОСАДКА 15.2% от пика: глобальный размер x0.3",
   "ЗАВИСШИЕ: 1 позиций открыты >24ч (проверить сигнал/ротацию)"
  ],
  "actions": [
@@ -23,8 +23,8 @@
    "bt_expect_pct": null
   },
   "spike_bb-BNBUSDT-5m": {
-   "n_paper": 14,
-   "avg_paper_pct": -0.819,
+   "n_paper": 15,
+   "avg_paper_pct": -0.556,
    "bt_expect_pct": null
   },
   "spike_revert-SUIUSDT-15m": {
