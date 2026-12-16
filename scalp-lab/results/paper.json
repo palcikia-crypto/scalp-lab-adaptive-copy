@@ -11,8 +11,8 @@
    "opened": "2026-12-15 12:30:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.51,
-   "last_ts": "2026-12-16 08:00:00",
-   "last_px": 0.0989,
+   "last_ts": "2026-12-16 08:30:00",
+   "last_px": 0.0992,
    "fund": 0.0,
    "weight": 0.063,
    "shadow": false
@@ -5415,15 +5415,15 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-16 08:15:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-16 08:00:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-16 08:00:00",
-  "wick_vol-OPUSDT-15m": "2026-12-16 08:00:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-16 08:15:00",
-  "wick_vol-FILUSDT-5m": "2026-12-16 08:15:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-16 08:40:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-16 08:30:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-16 08:30:00",
+  "wick_vol-OPUSDT-15m": "2026-12-16 08:30:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-16 08:40:00",
+  "wick_vol-FILUSDT-5m": "2026-12-16 08:40:00"
  },
- "updated": "2026-12-16T08:21:53Z",
- "runs": 504,
+ "updated": "2026-12-16T08:47:46Z",
+ "runs": 505,
  "alloc": {
   "spike_revert-SUIUSDT-15m": {
    "weight": 1.0,
@@ -5483,10 +5483,10 @@
  "brain_fit": {
   "spike_revert-SUIUSDT-15m": 0.875,
   "vol_burst_revert-ARBUSDT-15m": 0.875,
-  "wick_vol-OPUSDT-15m": 0.875,
+  "wick_vol-OPUSDT-15m": 0.77,
   "vol_burst_revert-ARBUSDT-5m": 0.875,
-  "wick_vol-FILUSDT-5m": 0.875,
-  "spike_bb-BNBUSDT-5m": 0.875
+  "wick_vol-FILUSDT-5m": 0.77,
+  "spike_bb-BNBUSDT-5m": 0.77
  },
  "reality": {
   "mult": 0.3,
@@ -5538,8 +5538,8 @@
    "weight": 0.131,
    "fit": 0.875,
    "mode": "live",
-   "sig_last": "2026-12-16 08:00:00",
-   "sig_pct": 39.44
+   "sig_last": "2026-12-16 08:30:00",
+   "sig_pct": 39.62
   },
   {
    "key": "wick_vol-OPUSDT-15m",
@@ -5558,8 +5558,8 @@
    "oos_sharpe": 1.65,
    "score": 1.99,
    "signal": 0.0,
-   "weight": 0.268,
-   "fit": 0.875,
+   "weight": 0.236,
+   "fit": 0.77,
    "mode": "live",
    "sig_last": "2026-12-15 07:15:00",
    "sig_pct": 16.33
@@ -5604,7 +5604,7 @@
    "score": 1.09,
    "signal": 0.0,
    "weight": 0.0,
-   "fit": 0.875,
+   "fit": 0.77,
    "mode": "shadow",
    "sig_last": "2026-12-15 20:00:00",
    "sig_pct": 44.57
@@ -5627,8 +5627,8 @@
    "oos_sharpe": 0.84,
    "score": 0.82,
    "signal": 0.0,
-   "weight": 0.131,
-   "fit": 0.875,
+   "weight": 0.115,
+   "fit": 0.77,
    "mode": "live",
    "sig_last": "2026-12-15 03:30:00",
    "sig_pct": 3.03
