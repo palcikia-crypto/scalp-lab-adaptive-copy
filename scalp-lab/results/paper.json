@@ -11,8 +11,8 @@
    "opened": "2026-12-17 13:38:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.41,
-   "last_ts": "2026-12-17 14:30:00",
-   "last_px": 2.298,
+   "last_ts": "2026-12-17 14:56:00",
+   "last_px": 2.343,
    "fund": 0.0,
    "weight": 0.1914,
    "shadow": false
@@ -26,10 +26,25 @@
    "opened": "2026-12-17 13:25:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.37,
-   "last_ts": "2026-12-17 14:25:00",
-   "last_px": 2.297,
+   "last_ts": "2026-12-17 14:50:00",
+   "last_px": 2.329,
    "fund": 0.0,
    "weight": 0.386628,
+   "shadow": false
+  },
+  "spike_bb-BNBUSDT-5m": {
+   "strategy": "spike_bb",
+   "symbol": "BNBUSDT",
+   "tf": "5m",
+   "signal": -1.0,
+   "entry": 442.4,
+   "opened": "2026-12-17 14:50:00",
+   "fee_mode": "maker",
+   "oos_sharpe": 0.84,
+   "last_ts": "2026-12-17 14:50:00",
+   "last_px": 442.4,
+   "fund": 0.0,
+   "weight": 0.12675,
    "shadow": false
   }
  },
@@ -5436,15 +5451,15 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-17 14:25:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-17 14:15:00",
-  "wick_vol-FILUSDT-5m": "2026-12-17 14:25:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-17 14:25:00",
-  "bb_maker-NEARUSDT-1m": "2026-12-17 14:30:00",
-  "wick_vol-OPUSDT-15m": "2026-12-17 14:15:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-17 14:50:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-17 14:30:00",
+  "wick_vol-FILUSDT-5m": "2026-12-17 14:50:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-17 14:50:00",
+  "bb_maker-NEARUSDT-1m": "2026-12-17 14:56:00",
+  "wick_vol-OPUSDT-15m": "2026-12-17 14:30:00"
  },
- "updated": "2026-12-17T14:31:50Z",
- "runs": 546,
+ "updated": "2026-12-17T14:57:43Z",
+ "runs": 547,
  "alloc": {
   "bb_maker-NEARUSDT-1m": {
    "weight": 0.5,
@@ -5502,12 +5517,12 @@
   }
  },
  "brain_fit": {
-  "bb_maker-NEARUSDT-1m": 1.055,
-  "vol_burst_revert-ARBUSDT-15m": 1.055,
-  "wick_vol-OPUSDT-15m": 1.055,
-  "bb_maker-NEARUSDT-5m": 1.055,
-  "wick_vol-FILUSDT-5m": 1.055,
-  "spike_bb-BNBUSDT-5m": 1.055
+  "bb_maker-NEARUSDT-1m": 0.611,
+  "vol_burst_revert-ARBUSDT-15m": 0.94,
+  "wick_vol-OPUSDT-15m": 0.94,
+  "bb_maker-NEARUSDT-5m": 1.171,
+  "wick_vol-FILUSDT-5m": 0.94,
+  "spike_bb-BNBUSDT-5m": 0.845
  },
  "reality": {
   "mult": 0.3,
@@ -5533,11 +5548,11 @@
    "oos_sharpe": 2.41,
    "score": 2.27,
    "signal": 1.0,
-   "weight": 0.158,
-   "fit": 1.055,
+   "weight": 0.092,
+   "fit": 0.611,
    "mode": "live",
-   "sig_last": "2026-12-17 14:30:00",
-   "sig_pct": 68.18
+   "sig_last": "2026-12-17 14:56:00",
+   "sig_pct": 69.09
   },
   {
    "key": "vol_burst_revert-ARBUSDT-15m",
@@ -5555,8 +5570,8 @@
    "oos_sharpe": 2.17,
    "score": 2.03,
    "signal": 0.0,
-   "weight": 0.158,
-   "fit": 1.055,
+   "weight": 0.141,
+   "fit": 0.94,
    "mode": "live",
    "sig_last": "2026-12-17 07:30:00",
    "sig_pct": 55.0
@@ -5578,8 +5593,8 @@
    "oos_sharpe": 2.85,
    "score": 1.99,
    "signal": 0.0,
-   "weight": 0.323,
-   "fit": 1.055,
+   "weight": 0.288,
+   "fit": 0.94,
    "mode": "live",
    "sig_last": "2026-12-16 14:45:00",
    "sig_pct": 14.16
@@ -5600,11 +5615,11 @@
    "oos_sharpe": 2.37,
    "score": 1.34,
    "signal": 1.0,
-   "weight": 0.158,
-   "fit": 1.055,
+   "weight": 0.176,
+   "fit": 1.171,
    "mode": "live",
-   "sig_last": "2026-12-17 14:25:00",
-   "sig_pct": 70.97
+   "sig_last": "2026-12-17 14:50:00",
+   "sig_pct": 71.12
   },
   {
    "key": "wick_vol-FILUSDT-5m",
@@ -5624,7 +5639,7 @@
    "score": 1.09,
    "signal": 0.0,
    "weight": 0.0,
-   "fit": 1.055,
+   "fit": 0.94,
    "mode": "shadow",
    "sig_last": "2026-12-17 09:55:00",
    "sig_pct": 49.63
@@ -5646,12 +5661,12 @@
    "gold": false,
    "oos_sharpe": 0.84,
    "score": 0.82,
-   "signal": 0.0,
-   "weight": 0.158,
-   "fit": 1.055,
+   "signal": -1.0,
+   "weight": 0.127,
+   "fit": 0.845,
    "mode": "live",
-   "sig_last": "2026-12-16 14:15:00",
-   "sig_pct": 6.05
+   "sig_last": "2026-12-17 14:50:00",
+   "sig_pct": 6.1
   }
  ],
  "stats": {
@@ -5660,7 +5675,7 @@
   "winrate": 63.1,
   "equity": 1672.48,
   "pnl_pct": 67.25,
-  "open": 2,
+  "open": 3,
   "shadow_trades": 56,
   "shadow_open": 0
  },
