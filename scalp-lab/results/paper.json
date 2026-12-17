@@ -11,8 +11,8 @@
    "opened": "2026-12-17 22:30:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.66,
-   "last_ts": "2026-12-17 22:55:00",
-   "last_px": 0.1068,
+   "last_ts": "2026-12-17 23:20:00",
+   "last_px": 0.1058,
    "fund": 0.0,
    "weight": 0.23099999999999998,
    "shadow": false
@@ -26,8 +26,8 @@
    "opened": "2026-12-17 21:35:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.1,
-   "last_ts": "2026-12-17 22:55:00",
-   "last_px": 2.3,
+   "last_ts": "2026-12-17 23:20:00",
+   "last_px": 2.275,
    "fund": 0.0,
    "weight": 0.093,
    "shadow": false
@@ -41,8 +41,8 @@
    "opened": "2026-12-17 22:30:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.67,
-   "last_ts": "2026-12-17 22:55:00",
-   "last_px": 2.3,
+   "last_ts": "2026-12-17 23:20:00",
+   "last_px": 2.275,
    "fund": 0.0,
    "weight": 0.22691999999999998,
    "shadow": false
@@ -5451,15 +5451,15 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-17 22:55:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-17 22:55:00",
-  "wick_vol-OPUSDT-15m": "2026-12-17 22:45:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-17 22:55:00",
-  "wick_vol-AVAXUSDT-15m": "2026-12-17 22:45:00",
-  "bollinger_reversion-NEARUSDT-5m": "2026-12-17 22:55:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-17 23:20:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-17 23:20:00",
+  "wick_vol-OPUSDT-15m": "2026-12-17 23:00:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-17 23:20:00",
+  "wick_vol-AVAXUSDT-15m": "2026-12-17 23:00:00",
+  "bollinger_reversion-NEARUSDT-5m": "2026-12-17 23:20:00"
  },
- "updated": "2026-12-17T23:02:10Z",
- "runs": 559,
+ "updated": "2026-12-17T23:27:59Z",
+ "runs": 560,
  "alloc": {
   "wick_vol-OPUSDT-15m": {
    "weight": 1.02,
@@ -5514,11 +5514,11 @@
  },
  "brain_fit": {
   "wick_vol-OPUSDT-15m": 0.875,
-  "vol_burst_revert-ARBUSDT-5m": 1.084,
-  "bb_maker-NEARUSDT-5m": 0.589,
+  "vol_burst_revert-ARBUSDT-5m": 1.288,
+  "bb_maker-NEARUSDT-5m": 0.582,
   "wick_vol-AVAXUSDT-15m": 0.875,
-  "bollinger_reversion-NEARUSDT-5m": 0.589,
-  "spike_bb-BNBUSDT-5m": 0.589
+  "bollinger_reversion-NEARUSDT-5m": 0.582,
+  "spike_bb-BNBUSDT-5m": 0.582
  },
  "reality": {
   "mult": 0.3,
@@ -5567,11 +5567,11 @@
    "oos_sharpe": 1.66,
    "score": 1.61,
    "signal": -1.0,
-   "weight": 0.325,
-   "fit": 1.084,
+   "weight": 0.386,
+   "fit": 1.288,
    "mode": "live",
-   "sig_last": "2026-12-17 22:55:00",
-   "sig_pct": 21.29
+   "sig_last": "2026-12-17 23:20:00",
+   "sig_pct": 21.54
   },
   {
    "key": "bb_maker-NEARUSDT-5m",
@@ -5589,11 +5589,11 @@
    "oos_sharpe": 2.1,
    "score": 1.34,
    "signal": 1.0,
-   "weight": 0.088,
-   "fit": 0.589,
+   "weight": 0.087,
+   "fit": 0.582,
    "mode": "live",
-   "sig_last": "2026-12-17 22:55:00",
-   "sig_pct": 62.63
+   "sig_last": "2026-12-17 23:20:00",
+   "sig_pct": 62.88
   },
   {
    "key": "wick_vol-AVAXUSDT-15m",
@@ -5634,11 +5634,11 @@
    "oos_sharpe": 1.67,
    "score": 1.14,
    "signal": 1.0,
-   "weight": 0.216,
-   "fit": 0.589,
+   "weight": 0.213,
+   "fit": 0.582,
    "mode": "live",
-   "sig_last": "2026-12-17 22:55:00",
-   "sig_pct": 58.76
+   "sig_last": "2026-12-17 23:20:00",
+   "sig_pct": 59.01
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
@@ -5658,8 +5658,8 @@
    "oos_sharpe": 0.84,
    "score": 0.82,
    "signal": 0.0,
-   "weight": 0.088,
-   "fit": 0.589,
+   "weight": 0.087,
+   "fit": 0.582,
    "mode": "live",
    "sig_last": "2026-12-17 19:50:00",
    "sig_pct": 9.08
