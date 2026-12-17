@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:06:51Z",
+ "updated": "2026-12-17T17:32:44Z",
  "equity": 1674.37,
  "peak": 1968.29,
  "drawdown_pct": 14.93,
@@ -12,7 +12,7 @@
  ],
  "per_strategy": {
   "bollinger_reversion-NEARUSDT-5m": {
-   "n_paper": 50,
+   "n_paper": 49,
    "avg_paper_pct": 2.632,
    "bt_expect_pct": null
   },
@@ -27,8 +27,8 @@
    "bt_expect_pct": null
   },
   "wick_vol-FILUSDT-5m": {
-   "n_paper": 50,
-   "avg_paper_pct": -0.86,
+   "n_paper": 51,
+   "avg_paper_pct": 0.048,
    "bt_expect_pct": null
   },
   "vol_burst_revert-ARBUSDT-5m": {
