@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:25:31Z",
+ "updated": "2026-12-17T06:51:18Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6058,
@@ -104,12 +104,11 @@
  },
  "brain": {
   "regimes": {
-   "range": 6,
-   "calm": 1
+   "range": 6
   },
   "learned": {
-   "meanrev:range": -0.033,
-   "meanrev:calm": -0.023,
+   "meanrev:range": 0.005,
+   "meanrev:calm": -0.014,
    "meanrev:spike": 0.088,
    "trend:trend": 0.069,
    "trend:range": 0.069,
@@ -128,64 +127,57 @@
  },
  "reality": {
   "mult": 0.3,
-  "drawdown_pct": 15.04,
+  "drawdown_pct": 14.9,
   "alerts": [
-   "ПРОСАДКА 15.0% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 14.9% от пика: глобальный размер x0.3"
   ]
  },
  "paper": {
-  "equity": 1672.19,
-  "pnl_pct": 67.22,
-  "winrate": 63.3,
-  "n_trades": 245,
-  "open": 1,
+  "equity": 1675.06,
+  "pnl_pct": 67.51,
+  "winrate": 63.8,
+  "n_trades": 243,
+  "open": 2,
   "portfolio": [
    {
     "key": "spike_revert-SUIUSDT-15m",
-    "weight": 0.231,
-    "fit": 0.77,
+    "weight": 0.278,
+    "fit": 0.925,
     "gold": true,
     "signal": 0.0
    },
    {
     "key": "vol_burst_revert-ARBUSDT-15m",
-    "weight": 0.134,
-    "fit": 0.894,
+    "weight": 0.139,
+    "fit": 0.925,
     "gold": false,
     "signal": 0.0
    },
    {
-    "key": "wick_vol-OPUSDT-15m",
-    "weight": 0.274,
-    "fit": 0.894,
-    "gold": true,
-    "signal": 0.0
-   },
-   {
     "key": "vol_burst_revert-ARBUSDT-5m",
-    "weight": 0.115,
-    "fit": 0.77,
+    "weight": 0.139,
+    "fit": 0.925,
     "gold": false,
     "signal": 0.0
    },
    {
     "key": "bb_maker-NEARUSDT-5m",
-    "weight": 0.271,
-    "fit": 0.894,
+    "weight": 0.28,
+    "fit": 0.925,
     "gold": false,
     "signal": -1.0
    },
    {
     "key": "wick_vol-FILUSDT-5m",
     "weight": 0.0,
-    "fit": 0.77,
+    "fit": 0.894,
     "gold": false,
     "signal": -1.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.134,
-    "fit": 0.894,
+    "weight": 0.139,
+    "fit": 0.925,
     "gold": false,
     "signal": 0.0
    }
