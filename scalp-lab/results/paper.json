@@ -11,8 +11,8 @@
    "opened": "2026-12-17 13:38:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.41,
-   "last_ts": "2026-12-17 13:38:00",
-   "last_px": 2.31,
+   "last_ts": "2026-12-17 14:04:00",
+   "last_px": 2.296,
    "fund": 0.0,
    "weight": 0.1914,
    "shadow": false
@@ -26,8 +26,8 @@
    "opened": "2026-12-17 13:25:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.37,
-   "last_ts": "2026-12-17 13:30:00",
-   "last_px": 2.31,
+   "last_ts": "2026-12-17 14:00:00",
+   "last_px": 2.296,
    "fund": 0.0,
    "weight": 0.386628,
    "shadow": false
@@ -5436,15 +5436,15 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-17 13:35:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-17 13:15:00",
-  "wick_vol-FILUSDT-5m": "2026-12-17 13:30:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-17 13:30:00",
-  "bb_maker-NEARUSDT-1m": "2026-12-17 13:38:00",
-  "wick_vol-OPUSDT-15m": "2026-12-17 13:15:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-17 14:00:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-17 13:45:00",
+  "wick_vol-FILUSDT-5m": "2026-12-17 14:00:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-17 14:00:00",
+  "bb_maker-NEARUSDT-1m": "2026-12-17 14:04:00",
+  "wick_vol-OPUSDT-15m": "2026-12-17 13:45:00"
  },
- "updated": "2026-12-17T13:40:03Z",
- "runs": 544,
+ "updated": "2026-12-17T14:05:57Z",
+ "runs": 545,
  "alloc": {
   "bb_maker-NEARUSDT-1m": {
    "weight": 0.5,
@@ -5474,12 +5474,12 @@
    "n_recent": 10
   },
   "bb_maker-NEARUSDT-5m": {
-   "weight": 1.01,
+   "weight": 0.5,
    "mode": "live",
-   "reason": "стабильный плюс (wr 70%, +0.3%) — размер повышен",
-   "recent_pnl": 0.26,
-   "recent_wr": 70.0,
-   "loss_streak": 0,
+   "reason": "минусовая серия (-0.0%, 1 убытков подряд) — размер снижен",
+   "recent_pnl": -0.02,
+   "recent_wr": 60.0,
+   "loss_streak": 1,
    "n_recent": 10
   },
   "wick_vol-FILUSDT-5m": {
@@ -5502,16 +5502,16 @@
   }
  },
  "brain_fit": {
-  "bb_maker-NEARUSDT-1m": 1.276,
-  "vol_burst_revert-ARBUSDT-15m": 1.126,
-  "wick_vol-OPUSDT-15m": 1.276,
-  "bb_maker-NEARUSDT-5m": 1.276,
-  "wick_vol-FILUSDT-5m": 1.276,
-  "spike_bb-BNBUSDT-5m": 1.276
+  "bb_maker-NEARUSDT-1m": 0.983,
+  "vol_burst_revert-ARBUSDT-15m": 0.983,
+  "wick_vol-OPUSDT-15m": 0.983,
+  "bb_maker-NEARUSDT-5m": 1.161,
+  "wick_vol-FILUSDT-5m": 0.983,
+  "spike_bb-BNBUSDT-5m": 0.983
  },
  "reality": {
   "mult": 0.3,
-  "dd_pct": 15.05,
+  "dd_pct": 15.03,
   "alerts": [
    "ПРОСАДКА 15.0% от пика: глобальный размер x0.3"
   ]
@@ -5533,11 +5533,11 @@
    "oos_sharpe": 2.41,
    "score": 2.27,
    "signal": 1.0,
-   "weight": 0.191,
-   "fit": 1.276,
+   "weight": 0.147,
+   "fit": 0.983,
    "mode": "live",
-   "sig_last": "2026-12-17 13:38:00",
-   "sig_pct": 66.38
+   "sig_last": "2026-12-17 14:04:00",
+   "sig_pct": 67.28
   },
   {
    "key": "vol_burst_revert-ARBUSDT-15m",
@@ -5555,8 +5555,8 @@
    "oos_sharpe": 2.17,
    "score": 2.03,
    "signal": 0.0,
-   "weight": 0.169,
-   "fit": 1.126,
+   "weight": 0.147,
+   "fit": 0.983,
    "mode": "live",
    "sig_last": "2026-12-17 07:30:00",
    "sig_pct": 55.0
@@ -5578,8 +5578,8 @@
    "oos_sharpe": 2.85,
    "score": 1.99,
    "signal": 0.0,
-   "weight": 0.39,
-   "fit": 1.276,
+   "weight": 0.301,
+   "fit": 0.983,
    "mode": "live",
    "sig_last": "2026-12-16 14:45:00",
    "sig_pct": 16.16
@@ -5600,11 +5600,11 @@
    "oos_sharpe": 2.37,
    "score": 1.34,
    "signal": 1.0,
-   "weight": 0.387,
-   "fit": 1.276,
+   "weight": 0.174,
+   "fit": 1.161,
    "mode": "live",
-   "sig_last": "2026-12-17 13:30:00",
-   "sig_pct": 70.42
+   "sig_last": "2026-12-17 14:00:00",
+   "sig_pct": 70.72
   },
   {
    "key": "wick_vol-FILUSDT-5m",
@@ -5624,7 +5624,7 @@
    "score": 1.09,
    "signal": 0.0,
    "weight": 0.0,
-   "fit": 1.276,
+   "fit": 0.983,
    "mode": "shadow",
    "sig_last": "2026-12-17 09:55:00",
    "sig_pct": 49.63
@@ -5647,8 +5647,8 @@
    "oos_sharpe": 0.84,
    "score": 0.82,
    "signal": 0.0,
-   "weight": 0.191,
-   "fit": 1.276,
+   "weight": 0.147,
+   "fit": 0.983,
    "mode": "live",
    "sig_last": "2026-12-16 14:15:00",
    "sig_pct": 6.05

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:39:39Z",
+ "updated": "2026-12-17T14:05:35Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6058,
@@ -108,8 +108,8 @@
    "calm": 1
   },
   "learned": {
-   "meanrev:range": 0.003,
-   "meanrev:calm": 0.003,
+   "meanrev:range": -0.027,
+   "meanrev:calm": 0.007,
    "meanrev:spike": 0.088,
    "trend:trend": 0.069,
    "trend:range": 0.069,
@@ -128,57 +128,57 @@
  },
  "reality": {
   "mult": 0.3,
-  "drawdown_pct": 15.05,
+  "drawdown_pct": 15.03,
   "alerts": [
    "ПРОСАДКА 15.0% от пика: глобальный размер x0.3"
   ]
  },
  "paper": {
-  "equity": 1672.08,
-  "pnl_pct": 67.21,
-  "winrate": 63.5,
+  "equity": 1672.48,
+  "pnl_pct": 67.25,
+  "winrate": 63.1,
   "n_trades": 244,
   "open": 2,
   "portfolio": [
    {
-    "key": "spike_revert-SUIUSDT-15m",
-    "weight": 0.39,
-    "fit": 1.3,
-    "gold": true,
-    "signal": 0.0
-   },
-   {
-    "key": "vol_burst_revert-ARBUSDT-15m",
-    "weight": 0.168,
-    "fit": 1.122,
-    "gold": false,
-    "signal": 0.0
-   },
-   {
-    "key": "vol_burst_revert-ARBUSDT-5m",
-    "weight": 0.195,
-    "fit": 1.3,
+    "key": "bb_maker-NEARUSDT-1m",
+    "weight": 0.191,
+    "fit": 1.276,
     "gold": false,
     "signal": 1.0
    },
    {
-    "key": "bb_maker-NEARUSDT-5m",
-    "weight": 0.394,
-    "fit": 1.3,
+    "key": "vol_burst_revert-ARBUSDT-15m",
+    "weight": 0.169,
+    "fit": 1.126,
     "gold": false,
-    "signal": -1.0
+    "signal": 0.0
+   },
+   {
+    "key": "wick_vol-OPUSDT-15m",
+    "weight": 0.39,
+    "fit": 1.276,
+    "gold": true,
+    "signal": 0.0
+   },
+   {
+    "key": "bb_maker-NEARUSDT-5m",
+    "weight": 0.387,
+    "fit": 1.276,
+    "gold": false,
+    "signal": 1.0
    },
    {
     "key": "wick_vol-FILUSDT-5m",
     "weight": 0.0,
-    "fit": 1.122,
+    "fit": 1.276,
     "gold": false,
     "signal": 0.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.195,
-    "fit": 1.3,
+    "weight": 0.191,
+    "fit": 1.276,
     "gold": false,
     "signal": 0.0
    }
