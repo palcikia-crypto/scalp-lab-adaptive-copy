@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-17T17:58:48Z",
+ "updated": "2026-12-17T18:24:40Z",
  "regimes": {
-  "range": [
+  "trend": [
    "bb_maker-NEARUSDT-1m",
+   "bb_maker-NEARUSDT-5m"
+  ],
+  "range": [
    "vol_burst_revert-ARBUSDT-15m"
   ],
   "calm": [
    "wick_vol-OPUSDT-15m",
    "spike_bb-BNBUSDT-5m"
-  ],
-  "trend": [
-   "bb_maker-NEARUSDT-5m"
   ],
   "spike": [
    "wick_vol-FILUSDT-5m"
@@ -18,57 +18,57 @@
  },
  "regime_detail": {
   "NEARUSDT-1m": {
-   "regime": "range",
-   "vol": 0.89,
-   "trend_score": -0.843,
+   "regime": "trend",
+   "vol": 0.66,
+   "trend_score": 0.651,
    "spike_score": 0.0
   },
   "ARBUSDT-15m": {
    "regime": "range",
-   "vol": 1.93,
-   "trend_score": -0.271,
+   "vol": 1.96,
+   "trend_score": -0.223,
    "spike_score": 0.033
   },
   "OPUSDT-15m": {
    "regime": "calm",
-   "vol": 1.01,
-   "trend_score": -0.04,
+   "vol": 1.08,
+   "trend_score": -0.02,
    "spike_score": 0.033
   },
   "NEARUSDT-5m": {
    "regime": "trend",
-   "vol": 1.02,
-   "trend_score": 0.501,
+   "vol": 0.69,
+   "trend_score": 0.446,
    "spike_score": 0.0
   },
   "FILUSDT-5m": {
    "regime": "spike",
-   "vol": 4.47,
-   "trend_score": 0.527,
-   "spike_score": 0.2
+   "vol": 3.28,
+   "trend_score": 0.684,
+   "spike_score": 0.233
   },
   "BNBUSDT-5m": {
    "regime": "calm",
-   "vol": 1.16,
-   "trend_score": 0.232,
+   "vol": 1.05,
+   "trend_score": 0.222,
    "spike_score": 0.033
   }
  },
  "fit": {
-  "bb_maker-NEARUSDT-1m": 1.3,
+  "bb_maker-NEARUSDT-1m": 0.623,
   "vol_burst_revert-ARBUSDT-15m": 1.3,
   "wick_vol-OPUSDT-15m": 0.77,
-  "bb_maker-NEARUSDT-5m": 0.616,
-  "wick_vol-FILUSDT-5m": 0.817,
+  "bb_maker-NEARUSDT-5m": 0.623,
+  "wick_vol-FILUSDT-5m": 0.804,
   "spike_bb-BNBUSDT-5m": 0.77
  },
  "learned": {
-  "meanrev:range": 0.024,
+  "meanrev:range": 0.026,
   "meanrev:calm": -0.13,
-  "meanrev:spike": 0.001,
+  "meanrev:spike": 0.0,
   "trend:trend": 0.069,
   "trend:range": 0.069,
-  "meanrev:trend": 0.004,
+  "meanrev:trend": 0.005,
   "meanrev:chop": -0.014
  }
 }
