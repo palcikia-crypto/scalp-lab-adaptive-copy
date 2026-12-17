@@ -1,66 +1,66 @@
 {
- "updated": "2026-12-17T09:51:48Z",
+ "updated": "2026-12-17T10:17:32Z",
  "regimes": {
   "range": [
    "spike_revert-SUIUSDT-15m",
    "vol_burst_revert-ARBUSDT-5m",
    "bb_maker-NEARUSDT-5m",
-   "wick_vol-FILUSDT-5m",
-   "spike_bb-BNBUSDT-5m"
+   "wick_vol-FILUSDT-5m"
   ],
   "calm": [
-   "vol_burst_revert-ARBUSDT-15m"
+   "vol_burst_revert-ARBUSDT-15m",
+   "spike_bb-BNBUSDT-5m"
   ]
  },
  "regime_detail": {
   "SUIUSDT-15m": {
    "regime": "range",
-   "vol": 0.61,
-   "trend_score": -0.82,
+   "vol": 0.63,
+   "trend_score": -0.961,
    "spike_score": 0.0
   },
   "ARBUSDT-15m": {
    "regime": "calm",
    "vol": 0.46,
-   "trend_score": 0.02,
+   "trend_score": 0.228,
    "spike_score": 0.0
   },
   "ARBUSDT-5m": {
    "regime": "range",
-   "vol": 0.71,
-   "trend_score": -0.551,
+   "vol": 0.77,
+   "trend_score": -0.68,
    "spike_score": 0.0
   },
   "NEARUSDT-5m": {
    "regime": "range",
-   "vol": 0.44,
-   "trend_score": -0.699,
+   "vol": 0.52,
+   "trend_score": -0.318,
    "spike_score": 0.0
   },
   "FILUSDT-5m": {
    "regime": "range",
-   "vol": 0.73,
-   "trend_score": -0.465,
+   "vol": 0.94,
+   "trend_score": -0.313,
    "spike_score": 0.0
   },
   "BNBUSDT-5m": {
-   "regime": "range",
-   "vol": 0.88,
-   "trend_score": -0.172,
+   "regime": "calm",
+   "vol": 0.68,
+   "trend_score": -0.145,
    "spike_score": 0.0
   }
  },
  "fit": {
-  "spike_revert-SUIUSDT-15m": 1.275,
-  "vol_burst_revert-ARBUSDT-15m": 1.086,
-  "vol_burst_revert-ARBUSDT-5m": 1.275,
-  "bb_maker-NEARUSDT-5m": 1.275,
-  "wick_vol-FILUSDT-5m": 1.275,
-  "spike_bb-BNBUSDT-5m": 1.275
+  "spike_revert-SUIUSDT-15m": 1.296,
+  "vol_burst_revert-ARBUSDT-15m": 1.09,
+  "vol_burst_revert-ARBUSDT-5m": 1.296,
+  "bb_maker-NEARUSDT-5m": 1.296,
+  "wick_vol-FILUSDT-5m": 1.296,
+  "spike_bb-BNBUSDT-5m": 1.09
  },
  "learned": {
-  "meanrev:range": 0.002,
-  "meanrev:calm": -0.0,
+  "meanrev:range": 0.005,
+  "meanrev:calm": -0.002,
   "meanrev:spike": 0.088,
   "trend:trend": 0.069,
   "trend:range": 0.069,
