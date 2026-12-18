@@ -11,8 +11,8 @@
    "opened": "2026-12-17 22:30:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.66,
-   "last_ts": "2026-12-17 23:45:00",
-   "last_px": 0.1043,
+   "last_ts": "2026-12-18 00:10:00",
+   "last_px": 0.1059,
    "fund": 0.0,
    "weight": 0.23099999999999998,
    "shadow": false
@@ -5421,15 +5421,15 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-17 23:45:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-17 23:45:00",
-  "wick_vol-OPUSDT-15m": "2026-12-17 23:30:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-17 23:45:00",
-  "wick_vol-AVAXUSDT-15m": "2026-12-17 23:30:00",
-  "bollinger_reversion-NEARUSDT-5m": "2026-12-17 23:45:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-18 00:10:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-18 00:10:00",
+  "wick_vol-OPUSDT-15m": "2026-12-18 00:00:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-18 00:10:00",
+  "wick_vol-AVAXUSDT-15m": "2026-12-18 00:00:00",
+  "bollinger_reversion-NEARUSDT-5m": "2026-12-18 00:10:00"
  },
- "updated": "2026-12-17T23:53:49Z",
- "runs": 561,
+ "updated": "2026-12-18T00:19:38Z",
+ "runs": 562,
  "alloc": {
   "wick_vol-OPUSDT-15m": {
    "weight": 1.02,
@@ -5452,10 +5452,10 @@
   "bb_maker-NEARUSDT-5m": {
    "weight": 0.5,
    "mode": "live",
-   "reason": "минусовая серия (-0.4%, 0 убытков подряд) — размер снижен",
-   "recent_pnl": -0.37,
-   "recent_wr": 50.0,
-   "loss_streak": 0,
+   "reason": "минусовая серия (-0.7%, 1 убытков подряд) — размер снижен",
+   "recent_pnl": -0.74,
+   "recent_wr": 40.0,
+   "loss_streak": 1,
    "n_recent": 10
   },
   "wick_vol-AVAXUSDT-15m": {
@@ -5464,12 +5464,12 @@
    "reason": "новая, сделок ещё нет"
   },
   "bollinger_reversion-NEARUSDT-5m": {
-   "weight": 1.22,
+   "weight": 1.17,
    "mode": "live",
-   "reason": "стабильный плюс (wr 100%, +4.4%) — размер повышен",
-   "recent_pnl": 4.39,
-   "recent_wr": 100.0,
-   "loss_streak": 0,
+   "reason": "стабильный плюс (wr 90%, +3.4%) — размер повышен",
+   "recent_pnl": 3.39,
+   "recent_wr": 90.0,
+   "loss_streak": 1,
    "n_recent": 10
   },
   "spike_bb-BNBUSDT-5m": {
@@ -5483,18 +5483,18 @@
   }
  },
  "brain_fit": {
-  "wick_vol-OPUSDT-15m": 0.551,
-  "vol_burst_revert-ARBUSDT-5m": 0.551,
-  "bb_maker-NEARUSDT-5m": 0.551,
-  "wick_vol-AVAXUSDT-15m": 1.3,
-  "bollinger_reversion-NEARUSDT-5m": 0.551,
-  "spike_bb-BNBUSDT-5m": 0.551
+  "wick_vol-OPUSDT-15m": 1.003,
+  "vol_burst_revert-ARBUSDT-5m": 0.42,
+  "bb_maker-NEARUSDT-5m": 0.42,
+  "wick_vol-AVAXUSDT-15m": 1.003,
+  "bollinger_reversion-NEARUSDT-5m": 0.42,
+  "spike_bb-BNBUSDT-5m": 0.8
  },
  "reality": {
   "mult": 0.3,
-  "dd_pct": 15.07,
+  "dd_pct": 15.88,
   "alerts": [
-   "ПРОСАДКА 15.1% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 15.9% от пика: глобальный размер x0.3"
   ]
  },
  "tops": [
@@ -5515,8 +5515,8 @@
    "oos_sharpe": 2.85,
    "score": 1.99,
    "signal": 0.0,
-   "weight": 0.169,
-   "fit": 0.551,
+   "weight": 0.307,
+   "fit": 1.003,
    "mode": "live",
    "sig_last": "2026-12-16 14:45:00",
    "sig_pct": 14.16
@@ -5537,11 +5537,11 @@
    "oos_sharpe": 1.66,
    "score": 1.61,
    "signal": -1.0,
-   "weight": 0.165,
-   "fit": 0.551,
+   "weight": 0.126,
+   "fit": 0.42,
    "mode": "live",
-   "sig_last": "2026-12-17 23:45:00",
-   "sig_pct": 21.79
+   "sig_last": "2026-12-18 00:10:00",
+   "sig_pct": 22.03
   },
   {
    "key": "bb_maker-NEARUSDT-5m",
@@ -5559,11 +5559,11 @@
    "oos_sharpe": 2.1,
    "score": 1.34,
    "signal": 1.0,
-   "weight": 0.083,
-   "fit": 0.551,
+   "weight": 0.063,
+   "fit": 0.42,
    "mode": "live",
-   "sig_last": "2026-12-17 23:45:00",
-   "sig_pct": 63.13
+   "sig_last": "2026-12-18 00:10:00",
+   "sig_pct": 62.28
   },
   {
    "key": "wick_vol-AVAXUSDT-15m",
@@ -5582,8 +5582,8 @@
    "oos_sharpe": 2.6,
    "score": 1.3,
    "signal": 0.0,
-   "weight": 0.39,
-   "fit": 1.3,
+   "weight": 0.301,
+   "fit": 1.003,
    "mode": "live",
    "sig_last": "2026-12-17 20:15:00",
    "sig_pct": 27.8
@@ -5604,11 +5604,11 @@
    "oos_sharpe": 1.67,
    "score": 1.14,
    "signal": 1.0,
-   "weight": 0.202,
-   "fit": 0.551,
+   "weight": 0.147,
+   "fit": 0.42,
    "mode": "live",
-   "sig_last": "2026-12-17 23:45:00",
-   "sig_pct": 59.26
+   "sig_last": "2026-12-18 00:10:00",
+   "sig_pct": 59.5
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
@@ -5628,8 +5628,8 @@
    "oos_sharpe": 0.84,
    "score": 0.82,
    "signal": 0.0,
-   "weight": 0.083,
-   "fit": 0.551,
+   "weight": 0.12,
+   "fit": 0.8,
    "mode": "live",
    "sig_last": "2026-12-17 19:50:00",
    "sig_pct": 9.08

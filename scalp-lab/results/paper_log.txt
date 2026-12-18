@@ -1,3 +1,1 @@
-paper: STOP LOSS bb_maker-NEARUSDT-5m -3.17%
-paper: STOP LOSS bollinger_reversion-NEARUSDT-5m -2.83%
 paper: equity 1655.76, trades 242, open 1, shadow 58
