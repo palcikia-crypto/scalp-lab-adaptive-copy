@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:20:02Z",
+ "updated": "2026-12-18T03:45:52Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6058,
@@ -104,12 +104,12 @@
  },
  "brain": {
   "regimes": {
-   "calm": 3,
-   "range": 3
+   "calm": 2,
+   "range": 4
   },
   "learned": {
-   "meanrev:range": -0.069,
-   "meanrev:calm": -0.084,
+   "meanrev:range": -0.054,
+   "meanrev:calm": -0.111,
    "meanrev:spike": -0.025,
    "trend:trend": 0.069,
    "trend:range": 0.069,
@@ -149,29 +149,29 @@
    },
    {
     "key": "vol_burst_revert-ARBUSDT-5m",
-    "weight": 0.115,
-    "fit": 0.77,
+    "weight": 0.131,
+    "fit": 0.875,
     "gold": false,
     "signal": 0.0
    },
    {
     "key": "bb_maker-NEARUSDT-5m",
-    "weight": 0.115,
-    "fit": 0.77,
+    "weight": 0.131,
+    "fit": 0.875,
     "gold": false,
     "signal": 1.0
    },
    {
     "key": "wick_vol-AVAXUSDT-15m",
-    "weight": 0.126,
-    "fit": 0.42,
+    "weight": 0.231,
+    "fit": 0.77,
     "gold": true,
     "signal": 0.0
    },
    {
     "key": "bollinger_reversion-NEARUSDT-5m",
-    "weight": 0.27,
-    "fit": 0.77,
+    "weight": 0.307,
+    "fit": 0.875,
     "gold": false,
     "signal": 1.0
    },
