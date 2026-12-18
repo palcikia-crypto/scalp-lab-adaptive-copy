@@ -5405,15 +5405,15 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-18 01:05:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-18 01:05:00",
-  "wick_vol-OPUSDT-15m": "2026-12-18 00:45:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-18 01:05:00",
-  "wick_vol-AVAXUSDT-15m": "2026-12-18 00:45:00",
-  "bollinger_reversion-NEARUSDT-5m": "2026-12-18 01:05:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-18 01:30:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-18 01:30:00",
+  "wick_vol-OPUSDT-15m": "2026-12-18 01:15:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-18 01:30:00",
+  "wick_vol-AVAXUSDT-15m": "2026-12-18 01:15:00",
+  "bollinger_reversion-NEARUSDT-5m": "2026-12-18 01:30:00"
  },
- "updated": "2026-12-18T01:11:18Z",
- "runs": 564,
+ "updated": "2026-12-18T01:37:07Z",
+ "runs": 565,
  "alloc": {
   "wick_vol-OPUSDT-15m": {
    "weight": 1.02,
@@ -5425,12 +5425,12 @@
    "n_recent": 10
   },
   "vol_burst_revert-ARBUSDT-5m": {
-   "weight": 1.0,
+   "weight": 0.5,
    "mode": "live",
-   "reason": "норма",
-   "recent_pnl": 0.09,
-   "recent_wr": 50.0,
-   "loss_streak": 0,
+   "reason": "минусовая серия (-0.1%, 1 убытков подряд) — размер снижен",
+   "recent_pnl": -0.06,
+   "recent_wr": 40.0,
+   "loss_streak": 1,
    "n_recent": 10
   },
   "bb_maker-NEARUSDT-5m": {
@@ -5472,11 +5472,11 @@
   "bb_maker-NEARUSDT-5m": 0.42,
   "wick_vol-AVAXUSDT-15m": 0.42,
   "bollinger_reversion-NEARUSDT-5m": 0.42,
-  "spike_bb-BNBUSDT-5m": 0.722
+  "spike_bb-BNBUSDT-5m": 0.691
  },
  "reality": {
   "mult": 0.3,
-  "dd_pct": 15.88,
+  "dd_pct": 15.92,
   "alerts": [
    "ПРОСАДКА 15.9% от пика: глобальный размер x0.3"
   ]
@@ -5521,7 +5521,7 @@
    "oos_sharpe": 1.66,
    "score": 1.61,
    "signal": 0.0,
-   "weight": 0.126,
+   "weight": 0.063,
    "fit": 0.42,
    "mode": "live",
    "sig_last": "2026-12-18 00:50:00",
@@ -5546,8 +5546,8 @@
    "weight": 0.063,
    "fit": 0.42,
    "mode": "live",
-   "sig_last": "2026-12-18 01:05:00",
-   "sig_pct": 62.83
+   "sig_last": "2026-12-18 01:30:00",
+   "sig_pct": 63.08
   },
   {
    "key": "wick_vol-AVAXUSDT-15m",
@@ -5591,8 +5591,8 @@
    "weight": 0.147,
    "fit": 0.42,
    "mode": "live",
-   "sig_last": "2026-12-18 01:05:00",
-   "sig_pct": 60.05
+   "sig_last": "2026-12-18 01:30:00",
+   "sig_pct": 60.3
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
@@ -5612,8 +5612,8 @@
    "oos_sharpe": 0.84,
    "score": 0.82,
    "signal": 0.0,
-   "weight": 0.108,
-   "fit": 0.722,
+   "weight": 0.104,
+   "fit": 0.691,
    "mode": "live",
    "sig_last": "2026-12-17 19:50:00",
    "sig_pct": 9.08

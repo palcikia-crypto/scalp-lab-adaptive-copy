@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:10:53Z",
+ "updated": "2026-12-18T01:36:42Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6058,
@@ -109,8 +109,8 @@
   },
   "learned": {
    "meanrev:range": -0.137,
-   "meanrev:calm": -0.091,
-   "meanrev:spike": -0.012,
+   "meanrev:calm": -0.123,
+   "meanrev:spike": -0.017,
    "trend:trend": 0.069,
    "trend:range": 0.069,
    "meanrev:trend": -0.053,
@@ -128,17 +128,17 @@
  },
  "reality": {
   "mult": 0.3,
-  "drawdown_pct": 15.88,
+  "drawdown_pct": 15.92,
   "alerts": [
    "ПРОСАДКА 15.9% от пика: глобальный размер x0.3"
   ]
  },
  "paper": {
-  "equity": 1655.76,
-  "pnl_pct": 65.58,
-  "winrate": 63.2,
-  "n_trades": 242,
-  "open": 1,
+  "equity": 1654.85,
+  "pnl_pct": 65.48,
+  "winrate": 63.0,
+  "n_trades": 243,
+  "open": 0,
   "portfolio": [
    {
     "key": "wick_vol-OPUSDT-15m",
@@ -152,7 +152,7 @@
     "weight": 0.126,
     "fit": 0.42,
     "gold": false,
-    "signal": -1.0
+    "signal": 0.0
    },
    {
     "key": "bb_maker-NEARUSDT-5m",
@@ -163,8 +163,8 @@
    },
    {
     "key": "wick_vol-AVAXUSDT-15m",
-    "weight": 0.231,
-    "fit": 0.77,
+    "weight": 0.126,
+    "fit": 0.42,
     "gold": true,
     "signal": 0.0
    },
@@ -177,8 +177,8 @@
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.114,
-    "fit": 0.758,
+    "weight": 0.108,
+    "fit": 0.722,
     "gold": false,
     "signal": 0.0
    }
