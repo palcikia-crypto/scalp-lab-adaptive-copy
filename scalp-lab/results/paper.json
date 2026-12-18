@@ -11,8 +11,8 @@
    "opened": "2026-12-18 01:35:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.1,
-   "last_ts": "2026-12-18 01:55:00",
-   "last_px": 2.262,
+   "last_ts": "2026-12-18 02:20:00",
+   "last_px": 2.235,
    "fund": 0.0,
    "weight": 0.063,
    "shadow": false
@@ -26,8 +26,8 @@
    "opened": "2026-12-18 01:35:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.67,
-   "last_ts": "2026-12-18 01:55:00",
-   "last_px": 2.262,
+   "last_ts": "2026-12-18 02:20:00",
+   "last_px": 2.235,
    "fund": 0.0,
    "weight": 0.14741999999999997,
    "shadow": false
@@ -5436,15 +5436,15 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-18 01:55:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-18 01:55:00",
-  "wick_vol-OPUSDT-15m": "2026-12-18 01:45:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-18 01:55:00",
-  "wick_vol-AVAXUSDT-15m": "2026-12-18 01:45:00",
-  "bollinger_reversion-NEARUSDT-5m": "2026-12-18 01:55:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-18 02:20:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-18 02:20:00",
+  "wick_vol-OPUSDT-15m": "2026-12-18 02:00:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-18 02:20:00",
+  "wick_vol-AVAXUSDT-15m": "2026-12-18 02:00:00",
+  "bollinger_reversion-NEARUSDT-5m": "2026-12-18 02:20:00"
  },
- "updated": "2026-12-18T02:02:58Z",
- "runs": 566,
+ "updated": "2026-12-18T02:28:48Z",
+ "runs": 567,
  "alloc": {
   "wick_vol-OPUSDT-15m": {
    "weight": 1.02,
@@ -5503,7 +5503,7 @@
   "bb_maker-NEARUSDT-5m": 0.42,
   "wick_vol-AVAXUSDT-15m": 0.42,
   "bollinger_reversion-NEARUSDT-5m": 0.42,
-  "spike_bb-BNBUSDT-5m": 0.665
+  "spike_bb-BNBUSDT-5m": 0.42
  },
  "reality": {
   "mult": 0.3,
@@ -5577,7 +5577,7 @@
    "weight": 0.063,
    "fit": 0.42,
    "mode": "live",
-   "sig_last": "2026-12-18 01:55:00",
+   "sig_last": "2026-12-18 02:20:00",
    "sig_pct": 63.18
   },
   {
@@ -5622,8 +5622,8 @@
    "weight": 0.147,
    "fit": 0.42,
    "mode": "live",
-   "sig_last": "2026-12-18 01:55:00",
-   "sig_pct": 60.55
+   "sig_last": "2026-12-18 02:20:00",
+   "sig_pct": 60.79
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
@@ -5643,8 +5643,8 @@
    "oos_sharpe": 0.84,
    "score": 0.82,
    "signal": 0.0,
-   "weight": 0.1,
-   "fit": 0.665,
+   "weight": 0.063,
+   "fit": 0.42,
    "mode": "live",
    "sig_last": "2026-12-17 19:50:00",
    "sig_pct": 9.08
