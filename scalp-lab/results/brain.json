@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:22:33Z",
+ "updated": "2026-12-18T07:48:42Z",
  "regimes": {
   "range": [
    "bb_maker-NEARUSDT-1m"
@@ -7,66 +7,66 @@
   "trend": [
    "spike_revert-SUIUSDT-15m",
    "vol_burst_revert-ARBUSDT-15m",
-   "wick_vol-OPUSDT-15m",
-   "spike_bb-BNBUSDT-5m"
+   "wick_vol-OPUSDT-15m"
   ],
   "calm": [
-   "wick_vol-FILUSDT-5m"
+   "wick_vol-FILUSDT-5m",
+   "spike_bb-BNBUSDT-5m"
   ]
  },
  "regime_detail": {
   "NEARUSDT-1m": {
    "regime": "range",
-   "vol": 1.11,
-   "trend_score": -0.357,
+   "vol": 0.81,
+   "trend_score": -0.538,
    "spike_score": 0.0
   },
   "SUIUSDT-15m": {
    "regime": "trend",
-   "vol": 0.87,
-   "trend_score": 0.684,
-   "spike_score": 0.033
+   "vol": 0.8,
+   "trend_score": 0.659,
+   "spike_score": 0.0
   },
   "ARBUSDT-15m": {
    "regime": "trend",
-   "vol": 0.67,
-   "trend_score": 0.351,
+   "vol": 0.7,
+   "trend_score": 0.323,
    "spike_score": 0.0
   },
   "OPUSDT-15m": {
    "regime": "trend",
-   "vol": 0.72,
-   "trend_score": 0.324,
+   "vol": 0.73,
+   "trend_score": 0.261,
    "spike_score": 0.0
   },
   "FILUSDT-5m": {
    "regime": "calm",
-   "vol": 0.99,
-   "trend_score": 0.244,
+   "vol": 0.61,
+   "trend_score": 0.172,
    "spike_score": 0.0
   },
   "BNBUSDT-5m": {
-   "regime": "trend",
-   "vol": 0.85,
-   "trend_score": 0.353,
+   "regime": "calm",
+   "vol": 0.73,
+   "trend_score": 0.172,
    "spike_score": 0.0
   }
  },
  "fit": {
-  "bb_maker-NEARUSDT-1m": 0.956,
+  "bb_maker-NEARUSDT-1m": 1.052,
   "spike_revert-SUIUSDT-15m": 0.42,
   "vol_burst_revert-ARBUSDT-15m": 0.42,
   "wick_vol-OPUSDT-15m": 0.42,
-  "wick_vol-FILUSDT-5m": 0.77,
-  "spike_bb-BNBUSDT-5m": 0.42
+  "wick_vol-FILUSDT-5m": 0.891,
+  "spike_bb-BNBUSDT-5m": 0.891
  },
  "learned": {
-  "meanrev:range": -0.024,
-  "meanrev:calm": -0.043,
+  "meanrev:range": -0.016,
+  "meanrev:calm": -0.016,
   "meanrev:spike": -0.025,
   "trend:trend": 0.069,
   "trend:range": 0.069,
-  "meanrev:trend": -0.072,
+  "meanrev:trend": -0.08,
   "meanrev:chop": -0.014
  }
 }
