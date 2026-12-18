@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:10:30Z",
+ "updated": "2026-12-18T23:36:37Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6058,
@@ -104,17 +104,18 @@
  },
  "brain": {
   "regimes": {
-   "range": 5,
+   "trend": 1,
+   "range": 4,
    "calm": 1,
    "spike": 1
   },
   "learned": {
-   "meanrev:range": -0.042,
-   "meanrev:calm": -0.051,
-   "meanrev:spike": -0.017,
+   "meanrev:range": -0.052,
+   "meanrev:calm": -0.049,
+   "meanrev:spike": -0.004,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": -0.006,
+   "meanrev:trend": 0.001,
    "meanrev:chop": -0.05
   },
   "confidence_pct": {
@@ -129,17 +130,17 @@
  },
  "reality": {
   "mult": 0.3,
-  "drawdown_pct": 15.92,
+  "drawdown_pct": 15.82,
   "alerts": [
-   "ПРОСАДКА 15.9% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 15.8% от пика: глобальный размер x0.3"
   ]
  },
  "paper": {
-  "equity": 1654.91,
-  "pnl_pct": 65.49,
-  "winrate": 62.9,
-  "n_trades": 245,
-  "open": 3,
+  "equity": 1656.82,
+  "pnl_pct": 65.68,
+  "winrate": 63.0,
+  "n_trades": 246,
+  "open": 2,
   "portfolio": [
    {
     "key": "bb_maker-NEARUSDT-1m",
@@ -171,15 +172,15 @@
    },
    {
     "key": "bb_maker-NEARUSDT-5m",
-    "weight": 0.131,
-    "fit": 0.875,
+    "weight": 0.115,
+    "fit": 0.77,
     "gold": false,
-    "signal": -1.0
+    "signal": 0.0
    },
    {
     "key": "wick_vol-FILUSDT-5m",
     "weight": 0.0,
-    "fit": 0.56,
+    "fit": 0.692,
     "gold": false,
     "signal": -1.0
    },
