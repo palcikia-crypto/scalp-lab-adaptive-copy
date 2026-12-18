@@ -1,2 +1,2 @@
-paper: STOP LOSS bb_maker-NEARUSDT-5m -2.59%
-paper: equity 1649.94, trades 243, open 3, shadow 57
+paper: STOP LOSS bb_maker-NEARUSDT-1m -2.54%
+paper: equity 1646.35, trades 243, open 2, shadow 57
