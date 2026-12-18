@@ -1,6 +1,6 @@
 {
  "capital_start": 1000,
- "equity": 1654.908707939971,
+ "equity": 1656.8189253816045,
  "positions": {
   "vol_burst_revert-ARBUSDT-15m": {
    "strategy": "vol_burst_revert",
@@ -11,25 +11,10 @@
    "opened": "2026-12-18 07:00:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.17,
-   "last_ts": "2026-12-18 22:15:00",
-   "last_px": 0.1096,
+   "last_ts": "2026-12-18 22:45:00",
+   "last_px": 0.1089,
    "fund": 0.0,
    "weight": 0.063,
-   "shadow": false
-  },
-  "bb_maker-NEARUSDT-5m": {
-   "strategy": "bb_maker",
-   "symbol": "NEARUSDT",
-   "tf": "5m",
-   "signal": -1.0,
-   "entry": 2.367,
-   "opened": "2026-12-18 21:50:00",
-   "fee_mode": "maker",
-   "oos_sharpe": 2.37,
-   "last_ts": "2026-12-18 22:35:00",
-   "last_px": 2.345,
-   "fund": 0.0,
-   "weight": 0.13125,
    "shadow": false
   },
   "wick_vol-FILUSDT-5m": {
@@ -41,32 +26,14 @@
    "opened": "2026-12-18 22:35:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.86,
-   "last_ts": "2026-12-18 22:35:00",
-   "last_px": 0.4648,
+   "last_ts": "2026-12-18 23:05:00",
+   "last_px": 0.4737,
    "fund": 0.0,
    "weight": 0.0,
    "shadow": true
   }
  },
  "closed": [
-  {
-   "key": "vol_burst_revert-ARBUSDT-5m",
-   "strategy": "vol_burst_revert",
-   "symbol": "ARBUSDT",
-   "tf": "5m",
-   "side": "short",
-   "entry": 0.1118,
-   "exit": 0.1147,
-   "pnl_pct": -0.0,
-   "pnl_raw_pct": -2.6439,
-   "weight": 0.0,
-   "shadow": true,
-   "fund_pct": 0.0,
-   "opened": "2026-11-25 19:10:00",
-   "closed_ts": "2026-11-26 00:10:00",
-   "fee_mode": "maker",
-   "reason": "stop loss"
-  },
   {
    "key": "bb_maker-NEARUSDT-5m",
    "strategy": "bb_maker",
@@ -5448,28 +5415,46 @@
    "closed_ts": "2026-12-18 21:50:00",
    "fee_mode": "maker",
    "reason": "signal flip"
+  },
+  {
+   "key": "bb_maker-NEARUSDT-5m",
+   "strategy": "bb_maker",
+   "symbol": "NEARUSDT",
+   "tf": "5m",
+   "side": "short",
+   "entry": 2.367,
+   "exit": 2.345,
+   "pnl_pct": 0.1154,
+   "pnl_raw_pct": 0.8794,
+   "weight": 0.13125,
+   "shadow": false,
+   "fund_pct": 0.0,
+   "opened": "2026-12-18 21:50:00",
+   "closed_ts": "2026-12-18 22:55:00",
+   "fee_mode": "maker",
+   "reason": "flat signal"
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-18 22:35:00",
-  "wick_vol-OPUSDT-15m": "2026-12-18 22:15:00",
-  "bb_maker-NEARUSDT-1m": "2026-12-18 22:43:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-18 22:15:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-18 22:15:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-18 22:35:00",
-  "wick_vol-FILUSDT-5m": "2026-12-18 22:35:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-18 23:05:00",
+  "wick_vol-OPUSDT-15m": "2026-12-18 22:45:00",
+  "bb_maker-NEARUSDT-1m": "2026-12-18 23:09:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-18 22:45:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-18 22:45:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-18 23:05:00",
+  "wick_vol-FILUSDT-5m": "2026-12-18 23:05:00"
  },
- "updated": "2026-12-18T22:44:49Z",
- "runs": 598,
+ "updated": "2026-12-18T23:10:58Z",
+ "runs": 599,
  "alloc": {
   "bb_maker-NEARUSDT-1m": {
    "weight": 0.5,
    "mode": "live",
-   "reason": "минусовая серия (-0.9%, 0 убытков подряд) — размер снижен",
-   "recent_pnl": -0.85,
-   "recent_wr": 71.4,
+   "reason": "минусовая серия (-0.7%, 0 убытков подряд) — размер снижен",
+   "recent_pnl": -0.69,
+   "recent_wr": 77.8,
    "loss_streak": 0,
-   "n_recent": 7
+   "n_recent": 9
   },
   "spike_revert-SUIUSDT-15m": {
    "weight": 1.0,
@@ -5501,9 +5486,9 @@
   "bb_maker-NEARUSDT-5m": {
    "weight": 0.5,
    "mode": "live",
-   "reason": "минусовая серия (-0.7%, 0 убытков подряд) — размер снижен",
-   "recent_pnl": -0.7,
-   "recent_wr": 40.0,
+   "reason": "минусовая серия (-0.2%, 0 убытков подряд) — размер снижен",
+   "recent_pnl": -0.2,
+   "recent_wr": 50.0,
    "loss_streak": 0,
    "n_recent": 10
   },
@@ -5531,15 +5516,15 @@
   "spike_revert-SUIUSDT-15m": 0.875,
   "vol_burst_revert-ARBUSDT-15m": 0.875,
   "wick_vol-OPUSDT-15m": 0.875,
-  "bb_maker-NEARUSDT-5m": 0.875,
-  "wick_vol-FILUSDT-5m": 0.56,
+  "bb_maker-NEARUSDT-5m": 0.77,
+  "wick_vol-FILUSDT-5m": 0.692,
   "spike_bb-BNBUSDT-5m": 0.875
  },
  "reality": {
   "mult": 0.3,
-  "dd_pct": 16.3,
+  "dd_pct": 15.92,
   "alerts": [
-   "ПРОСАДКА 16.3% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 15.9% от пика: глобальный размер x0.3"
   ]
  },
  "tops": [
@@ -5607,8 +5592,8 @@
    "weight": 0.263,
    "fit": 0.875,
    "mode": "live",
-   "sig_last": "2026-12-18 22:15:00",
-   "sig_pct": 66.03
+   "sig_last": "2026-12-18 22:45:00",
+   "sig_pct": 66.2
   },
   {
    "key": "wick_vol-OPUSDT-15m",
@@ -5648,12 +5633,12 @@
    "gold": false,
    "oos_sharpe": 2.37,
    "score": 1.34,
-   "signal": -1.0,
-   "weight": 0.131,
-   "fit": 0.875,
+   "signal": 0.0,
+   "weight": 0.115,
+   "fit": 0.77,
    "mode": "live",
-   "sig_last": "2026-12-18 22:35:00",
-   "sig_pct": 68.44
+   "sig_last": "2026-12-18 22:50:00",
+   "sig_pct": 68.49
   },
   {
    "key": "wick_vol-FILUSDT-5m",
@@ -5673,10 +5658,10 @@
    "score": 1.09,
    "signal": -1.0,
    "weight": 0.0,
-   "fit": 0.56,
+   "fit": 0.692,
    "mode": "shadow",
-   "sig_last": "2026-12-18 22:35:00",
-   "sig_pct": 51.51
+   "sig_last": "2026-12-18 23:05:00",
+   "sig_pct": 51.81
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
@@ -5704,13 +5689,13 @@
   }
  ],
  "stats": {
-  "n_trades": 245,
-  "wins": 154,
-  "winrate": 62.9,
-  "equity": 1654.91,
-  "pnl_pct": 65.49,
-  "open": 3,
-  "shadow_trades": 55,
+  "n_trades": 246,
+  "wins": 155,
+  "winrate": 63.0,
+  "equity": 1656.82,
+  "pnl_pct": 65.68,
+  "open": 2,
+  "shadow_trades": 54,
   "shadow_open": 1
  },
  "filter_stats": {
