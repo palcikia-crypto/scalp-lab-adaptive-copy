@@ -5405,15 +5405,15 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-18 03:40:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-18 03:40:00",
-  "wick_vol-OPUSDT-15m": "2026-12-18 03:30:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-18 03:40:00",
-  "wick_vol-AVAXUSDT-15m": "2026-12-18 03:30:00",
-  "bollinger_reversion-NEARUSDT-5m": "2026-12-18 03:40:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-18 04:05:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-18 04:05:00",
+  "wick_vol-OPUSDT-15m": "2026-12-18 03:45:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-18 04:05:00",
+  "wick_vol-AVAXUSDT-15m": "2026-12-18 03:45:00",
+  "bollinger_reversion-NEARUSDT-5m": "2026-12-18 04:05:00"
  },
- "updated": "2026-12-18T03:46:17Z",
- "runs": 570,
+ "updated": "2026-12-18T04:12:06Z",
+ "runs": 571,
  "alloc": {
   "wick_vol-OPUSDT-15m": {
    "weight": 1.02,
@@ -5436,10 +5436,10 @@
   "bb_maker-NEARUSDT-5m": {
    "weight": 0.5,
    "mode": "live",
-   "reason": "минусовая серия (-0.7%, 1 убытков подряд) — размер снижен",
-   "recent_pnl": -0.74,
+   "reason": "минусовая серия (-0.5%, 2 убытков подряд) — размер снижен",
+   "recent_pnl": -0.53,
    "recent_wr": 40.0,
-   "loss_streak": 1,
+   "loss_streak": 2,
    "n_recent": 10
   },
   "wick_vol-AVAXUSDT-15m": {
@@ -5448,12 +5448,12 @@
    "reason": "новая, сделок ещё нет"
   },
   "bollinger_reversion-NEARUSDT-5m": {
-   "weight": 1.17,
+   "weight": 1.16,
    "mode": "live",
-   "reason": "стабильный плюс (wr 90%, +3.4%) — размер повышен",
-   "recent_pnl": 3.39,
-   "recent_wr": 90.0,
-   "loss_streak": 1,
+   "reason": "стабильный плюс (wr 80%, +3.1%) — размер повышен",
+   "recent_pnl": 3.15,
+   "recent_wr": 80.0,
+   "loss_streak": 2,
    "n_recent": 10
   },
   "spike_bb-BNBUSDT-5m": {
@@ -5476,9 +5476,9 @@
  },
  "reality": {
   "mult": 0.3,
-  "dd_pct": 15.92,
+  "dd_pct": 16.04,
   "alerts": [
-   "ПРОСАДКА 15.9% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 16.0% от пика: глобальный размер x0.3"
   ]
  },
  "tops": [
@@ -5588,7 +5588,7 @@
    "oos_sharpe": 1.67,
    "score": 1.14,
    "signal": 0.0,
-   "weight": 0.307,
+   "weight": 0.304,
    "fit": 0.875,
    "mode": "live",
    "sig_last": "2026-12-18 03:15:00",
