@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T14:42:41Z",
- "equity": 1652.95,
+ "updated": "2026-12-18T15:08:51Z",
+ "equity": 1653.61,
  "peak": 1968.29,
- "drawdown_pct": 16.02,
+ "drawdown_pct": 15.99,
  "global_mult": 0.3,
  "alerts": [
   "ПРОСАДКА 16.0% от пика: глобальный размер x0.3"
@@ -12,7 +12,7 @@
  ],
  "per_strategy": {
   "bollinger_reversion-NEARUSDT-5m": {
-   "n_paper": 48,
+   "n_paper": 47,
    "avg_paper_pct": 0.779,
    "bt_expect_pct": null
   },
