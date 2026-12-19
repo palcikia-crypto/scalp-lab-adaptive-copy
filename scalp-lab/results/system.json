@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:57:50Z",
+ "updated": "2026-12-19T04:23:56Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6058,
@@ -108,12 +108,12 @@
    "trend": 2
   },
   "learned": {
-   "meanrev:range": -0.035,
+   "meanrev:range": -0.039,
    "meanrev:calm": -0.043,
    "meanrev:spike": -0.041,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": -0.008,
+   "meanrev:trend": -0.012,
    "meanrev:chop": -0.05
   },
   "confidence_pct": {
@@ -128,64 +128,64 @@
  },
  "reality": {
   "mult": 0.3,
-  "drawdown_pct": 16.12,
+  "drawdown_pct": 16.23,
   "alerts": [
-   "ПРОСАДКА 16.1% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 16.2% от пика: глобальный размер x0.3"
   ]
  },
  "paper": {
-  "equity": 1650.94,
-  "pnl_pct": 65.09,
-  "winrate": 63.7,
+  "equity": 1648.92,
+  "pnl_pct": 64.89,
+  "winrate": 63.3,
   "n_trades": 245,
   "open": 4,
   "portfolio": [
    {
     "key": "bb_maker-NEARUSDT-1m",
-    "weight": 0.134,
-    "fit": 0.896,
+    "weight": 0.136,
+    "fit": 0.904,
     "gold": false,
     "signal": 0.0
    },
    {
     "key": "spike_revert-SUIUSDT-15m",
-    "weight": 0.231,
-    "fit": 0.77,
+    "weight": 0.168,
+    "fit": 0.56,
     "gold": true,
     "signal": 0.0
    },
    {
     "key": "vol_burst_revert-ARBUSDT-15m",
-    "weight": 0.092,
-    "fit": 0.611,
+    "weight": 0.084,
+    "fit": 0.56,
     "gold": false,
     "signal": 1.0
    },
    {
     "key": "wick_vol-OPUSDT-15m",
-    "weight": 0.269,
-    "fit": 0.896,
+    "weight": 0.271,
+    "fit": 0.904,
     "gold": true,
     "signal": 1.0
    },
    {
     "key": "bb_maker-NEARUSDT-5m",
-    "weight": 0.134,
-    "fit": 0.896,
+    "weight": 0.136,
+    "fit": 0.904,
     "gold": false,
     "signal": -1.0
    },
    {
     "key": "wick_vol-FILUSDT-5m",
     "weight": 0.0,
-    "fit": 0.896,
+    "fit": 0.904,
     "gold": false,
     "signal": -1.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.134,
-    "fit": 0.896,
+    "weight": 0.136,
+    "fit": 0.904,
     "gold": false,
     "signal": -1.0
    }
