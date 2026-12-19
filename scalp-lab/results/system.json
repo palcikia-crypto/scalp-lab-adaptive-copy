@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:05:35Z",
+ "updated": "2026-12-19T03:31:43Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6058,
@@ -104,16 +104,17 @@
  },
  "brain": {
   "regimes": {
-   "calm": 3,
-   "range": 4
+   "range": 5,
+   "calm": 1,
+   "trend": 1
   },
   "learned": {
-   "meanrev:range": -0.019,
-   "meanrev:calm": -0.027,
+   "meanrev:range": -0.035,
+   "meanrev:calm": -0.039,
    "meanrev:spike": -0.041,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": 0.006,
+   "meanrev:trend": 0.002,
    "meanrev:chop": -0.05
   },
   "confidence_pct": {
@@ -128,64 +129,64 @@
  },
  "reality": {
   "mult": 0.3,
-  "drawdown_pct": 15.86,
+  "drawdown_pct": 16.13,
   "alerts": [
-   "ПРОСАДКА 15.9% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 16.1% от пика: глобальный размер x0.3"
   ]
  },
  "paper": {
-  "equity": 1656.12,
-  "pnl_pct": 65.61,
-  "winrate": 63.7,
+  "equity": 1650.87,
+  "pnl_pct": 65.09,
+  "winrate": 63.3,
   "n_trades": 245,
   "open": 4,
   "portfolio": [
    {
     "key": "bb_maker-NEARUSDT-1m",
-    "weight": 0.157,
-    "fit": 1.047,
+    "weight": 0.129,
+    "fit": 0.861,
     "gold": false,
     "signal": -1.0
    },
    {
     "key": "spike_revert-SUIUSDT-15m",
-    "weight": 0.314,
-    "fit": 1.047,
+    "weight": 0.258,
+    "fit": 0.861,
     "gold": true,
     "signal": 0.0
    },
    {
     "key": "vol_burst_revert-ARBUSDT-15m",
-    "weight": 0.295,
-    "fit": 0.985,
+    "weight": 0.258,
+    "fit": 0.861,
     "gold": false,
     "signal": 1.0
    },
    {
     "key": "wick_vol-OPUSDT-15m",
-    "weight": 0.157,
-    "fit": 1.047,
+    "weight": 0.159,
+    "fit": 1.059,
     "gold": true,
-    "signal": -1.0
+    "signal": 1.0
    },
    {
     "key": "bb_maker-NEARUSDT-5m",
-    "weight": 0.09,
-    "fit": 0.601,
+    "weight": 0.159,
+    "fit": 1.059,
     "gold": false,
     "signal": -1.0
    },
    {
     "key": "wick_vol-FILUSDT-5m",
     "weight": 0.0,
-    "fit": 1.047,
+    "fit": 1.059,
     "gold": false,
     "signal": -1.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.157,
-    "fit": 1.047,
+    "weight": 0.159,
+    "fit": 1.059,
     "gold": false,
     "signal": -1.0
    }
