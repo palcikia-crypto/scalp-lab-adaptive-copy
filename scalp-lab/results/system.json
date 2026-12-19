@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:21:16Z",
+ "updated": "2026-12-19T08:46:55Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6058,
@@ -141,50 +141,50 @@
   "portfolio": [
    {
     "key": "spike_revert-SUIUSDT-15m",
-    "weight": 0.308,
-    "fit": 1.026,
+    "weight": 0.307,
+    "fit": 1.025,
     "gold": true,
     "signal": 0.0
    },
    {
     "key": "wick_vol-OPUSDT-15m",
-    "weight": 0.308,
-    "fit": 1.026,
+    "weight": 0.307,
+    "fit": 1.025,
     "gold": true,
     "signal": 1.0
    },
    {
     "key": "vol_burst_revert-ARBUSDT-5m",
     "weight": 0.154,
-    "fit": 1.026,
+    "fit": 1.025,
     "gold": false,
     "signal": 0.0
    },
    {
     "key": "bb_maker-NEARUSDT-5m",
     "weight": 0.154,
-    "fit": 1.026,
+    "fit": 1.025,
     "gold": false,
     "signal": 0.0
    },
    {
     "key": "wick_vol-AVAXUSDT-15m",
-    "weight": 0.308,
-    "fit": 1.026,
+    "weight": 0.307,
+    "fit": 1.025,
     "gold": true,
     "signal": 0.0
    },
    {
     "key": "bollinger_reversion-NEARUSDT-5m",
     "weight": 0.357,
-    "fit": 1.026,
+    "fit": 1.025,
     "gold": false,
     "signal": 0.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
     "weight": 0.154,
-    "fit": 1.026,
+    "fit": 1.025,
     "gold": false,
     "signal": 0.0
    }
