@@ -11,8 +11,8 @@
    "opened": "2026-12-19 02:45:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.28,
-   "last_ts": "2026-12-19 06:45:00",
-   "last_px": 0.0655,
+   "last_ts": "2026-12-19 07:15:00",
+   "last_px": 0.0657,
    "fund": 0.0,
    "weight": 0.15885,
    "shadow": false
@@ -5421,16 +5421,16 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-19 06:55:00",
-  "wick_vol-OPUSDT-15m": "2026-12-19 06:45:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-19 06:45:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-19 06:55:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-19 06:55:00",
-  "wick_vol-AVAXUSDT-15m": "2026-12-19 06:45:00",
-  "bollinger_reversion-NEARUSDT-5m": "2026-12-19 06:55:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-19 07:25:00",
+  "wick_vol-OPUSDT-15m": "2026-12-19 07:15:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-19 07:15:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-19 07:25:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-19 07:25:00",
+  "wick_vol-AVAXUSDT-15m": "2026-12-19 07:15:00",
+  "bollinger_reversion-NEARUSDT-5m": "2026-12-19 07:25:00"
  },
- "updated": "2026-12-19T07:04:37Z",
- "runs": 612,
+ "updated": "2026-12-19T07:30:18Z",
+ "runs": 613,
  "alloc": {
   "spike_revert-SUIUSDT-15m": {
    "weight": 1.0,
@@ -5462,10 +5462,10 @@
   "bb_maker-NEARUSDT-5m": {
    "weight": 0.5,
    "mode": "live",
-   "reason": "минусовая серия (-0.2%, 1 убытков подряд) — размер снижен",
-   "recent_pnl": -0.22,
-   "recent_wr": 50.0,
-   "loss_streak": 1,
+   "reason": "минусовая серия (-0.1%, 0 убытков подряд) — размер снижен",
+   "recent_pnl": -0.11,
+   "recent_wr": 60.0,
+   "loss_streak": 0,
    "n_recent": 10
   },
   "wick_vol-AVAXUSDT-15m": {
@@ -5485,28 +5485,27 @@
   "spike_bb-BNBUSDT-5m": {
    "weight": 0.5,
    "mode": "live",
-   "reason": "минусовая серия (-0.5%, 3 убытков подряд) — размер снижен",
-   "recent_pnl": -0.46,
-   "recent_wr": 40.0,
-   "loss_streak": 3,
+   "reason": "минусовая серия (-0.5%, 4 убытков подряд) — размер снижен",
+   "recent_pnl": -0.53,
+   "recent_wr": 30.0,
+   "loss_streak": 4,
    "n_recent": 10
   }
  },
  "brain_fit": {
   "spike_revert-SUIUSDT-15m": 0.77,
-  "wick_vol-OPUSDT-15m": 0.875,
-  "vol_burst_revert-ARBUSDT-5m": 0.875,
-  "bb_maker-NEARUSDT-5m": 0.875,
-  "wick_vol-AVAXUSDT-15m": 0.875,
-  "bollinger_reversion-NEARUSDT-5m": 0.875,
-  "spike_bb-BNBUSDT-5m": 0.875
+  "wick_vol-OPUSDT-15m": 1.001,
+  "vol_burst_revert-ARBUSDT-5m": 1.001,
+  "bb_maker-NEARUSDT-5m": 1.001,
+  "wick_vol-AVAXUSDT-15m": 1.001,
+  "bollinger_reversion-NEARUSDT-5m": 1.001,
+  "spike_bb-BNBUSDT-5m": 1.001
  },
  "reality": {
   "mult": 0.3,
-  "dd_pct": 16.23,
+  "dd_pct": 15.87,
   "alerts": [
-   "ПРОСАДКА 16.2% от пика: глобальный размер x0.3",
-   "ЗАВИСШИЕ: 1 позиций открыты >24ч (проверить сигнал/ротацию)"
+   "ПРОСАДКА 15.9% от пика: глобальный размер x0.3"
   ]
  },
  "tops": [
@@ -5550,11 +5549,11 @@
    "oos_sharpe": 2.85,
    "score": 1.99,
    "signal": 1.0,
-   "weight": 0.263,
-   "fit": 0.875,
+   "weight": 0.3,
+   "fit": 1.001,
    "mode": "live",
-   "sig_last": "2026-12-19 06:45:00",
-   "sig_pct": 16.68
+   "sig_last": "2026-12-19 07:15:00",
+   "sig_pct": 16.85
   },
   {
    "key": "vol_burst_revert-ARBUSDT-5m",
@@ -5572,8 +5571,8 @@
    "oos_sharpe": 1.66,
    "score": 1.61,
    "signal": 0.0,
-   "weight": 0.131,
-   "fit": 0.875,
+   "weight": 0.15,
+   "fit": 1.001,
    "mode": "live",
    "sig_last": "2026-12-18 00:50:00",
    "sig_pct": 14.74
@@ -5594,8 +5593,8 @@
    "oos_sharpe": 2.1,
    "score": 1.34,
    "signal": 0.0,
-   "weight": 0.131,
-   "fit": 0.875,
+   "weight": 0.15,
+   "fit": 1.001,
    "mode": "live",
    "sig_last": "2026-12-19 06:15:00",
    "sig_pct": 64.57
@@ -5617,8 +5616,8 @@
    "oos_sharpe": 2.6,
    "score": 1.3,
    "signal": 0.0,
-   "weight": 0.263,
-   "fit": 0.875,
+   "weight": 0.3,
+   "fit": 1.001,
    "mode": "live",
    "sig_last": "2026-12-18 20:15:00",
    "sig_pct": 28.06
@@ -5639,8 +5638,8 @@
    "oos_sharpe": 1.67,
    "score": 1.14,
    "signal": 0.0,
-   "weight": 0.304,
-   "fit": 0.875,
+   "weight": 0.348,
+   "fit": 1.001,
    "mode": "live",
    "sig_last": "2026-12-19 06:10:00",
    "sig_pct": 63.18
@@ -5663,8 +5662,8 @@
    "oos_sharpe": 0.84,
    "score": 0.82,
    "signal": 0.0,
-   "weight": 0.131,
-   "fit": 0.875,
+   "weight": 0.15,
+   "fit": 1.001,
    "mode": "live",
    "sig_last": "2026-12-19 05:30:00",
    "sig_pct": 15.14
