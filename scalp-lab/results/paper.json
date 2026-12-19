@@ -11,8 +11,8 @@
    "opened": "2026-12-19 10:20:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.1,
-   "last_ts": "2026-12-19 10:50:00",
-   "last_px": 2.411,
+   "last_ts": "2026-12-19 11:15:00",
+   "last_px": 2.422,
    "fund": 0.0,
    "weight": 0.16140000000000002,
    "shadow": false
@@ -26,8 +26,8 @@
    "opened": "2026-12-19 10:20:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.67,
-   "last_ts": "2026-12-19 10:50:00",
-   "last_px": 2.411,
+   "last_ts": "2026-12-19 11:15:00",
+   "last_px": 2.422,
    "fund": 0.0,
    "weight": 0.37444799999999995,
    "shadow": false
@@ -5436,16 +5436,16 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-19 10:50:00",
-  "wick_vol-OPUSDT-15m": "2026-12-19 10:30:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-19 10:30:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-19 10:50:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-19 10:50:00",
-  "wick_vol-AVAXUSDT-15m": "2026-12-19 10:30:00",
-  "bollinger_reversion-NEARUSDT-5m": "2026-12-19 10:50:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-19 11:15:00",
+  "wick_vol-OPUSDT-15m": "2026-12-19 11:00:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-19 11:00:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-19 11:15:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-19 11:15:00",
+  "wick_vol-AVAXUSDT-15m": "2026-12-19 11:00:00",
+  "bollinger_reversion-NEARUSDT-5m": "2026-12-19 11:15:00"
  },
- "updated": "2026-12-19T10:55:31Z",
- "runs": 621,
+ "updated": "2026-12-19T11:21:13Z",
+ "runs": 622,
  "alloc": {
   "spike_revert-SUIUSDT-15m": {
    "weight": 1.0,
@@ -5568,7 +5568,7 @@
    "fit": 1.076,
    "mode": "live",
    "sig_last": "2026-12-19 08:15:00",
-   "sig_pct": 17.2
+   "sig_pct": 15.12
   },
   {
    "key": "vol_burst_revert-ARBUSDT-5m",
@@ -5611,8 +5611,8 @@
    "weight": 0.161,
    "fit": 1.076,
    "mode": "live",
-   "sig_last": "2026-12-19 10:50:00",
-   "sig_pct": 63.18
+   "sig_last": "2026-12-19 11:15:00",
+   "sig_pct": 63.42
   },
   {
    "key": "wick_vol-AVAXUSDT-15m",
@@ -5635,7 +5635,7 @@
    "fit": 1.076,
    "mode": "live",
    "sig_last": "2026-12-18 20:15:00",
-   "sig_pct": 27.19
+   "sig_pct": 26.93
   },
   {
    "key": "bollinger_reversion-NEARUSDT-5m",
@@ -5656,8 +5656,8 @@
    "weight": 0.374,
    "fit": 1.076,
    "mode": "live",
-   "sig_last": "2026-12-19 10:50:00",
-   "sig_pct": 62.18
+   "sig_last": "2026-12-19 11:15:00",
+   "sig_pct": 62.43
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
