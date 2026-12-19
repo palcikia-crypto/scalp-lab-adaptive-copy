@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:29:31Z",
+ "updated": "2026-12-19T10:55:12Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6058,
@@ -137,7 +137,7 @@
   "pnl_pct": 65.7,
   "winrate": 62.9,
   "n_trades": 245,
-  "open": 0,
+  "open": 2,
   "portfolio": [
    {
     "key": "spike_revert-SUIUSDT-15m",
@@ -165,7 +165,7 @@
     "weight": 0.161,
     "fit": 1.076,
     "gold": false,
-    "signal": 0.0
+    "signal": 1.0
    },
    {
     "key": "wick_vol-AVAXUSDT-15m",
@@ -179,7 +179,7 @@
     "weight": 0.374,
     "fit": 1.076,
     "gold": false,
-    "signal": 0.0
+    "signal": 1.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
